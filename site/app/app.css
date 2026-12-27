@@ -208,9 +208,10 @@ mark { background: var(--mark); color: inherit; }
 .works h2 { grid-row: span 3; font-size: 1.6rem; }
 .works span { color: var(--ink-2); font-size: 1rem; }
 .works a { justify-self: start; }
+.works .ways { margin-top: 0; }
 .lost { min-height: 60vh; padding-block: 6rem; }
 .lost h1 { font-size: 3rem; margin-bottom: 1rem; }
-.ways { display: flex; gap: 2rem; margin-top: 2rem; }
+.ways { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 2rem; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; padding: 2.5rem var(--edge); background: var(--slate); color: #b9c8c1; font-size: 1rem; }
 .painting + .foot, main:has(.painting) + .foot { border-top: 1px solid var(--slate-2); }
 .foot a { margin-right: 1.5rem; }
@@ -258,10 +259,15 @@ mark { background: var(--mark); color: inherit; }
 .novel ol { list-style: none; padding: 0; margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); column-gap: 3rem; }
 .novel li a { display: flex; gap: 1rem; padding-block: .75rem; border-bottom: 1px solid var(--line); text-decoration: none; }
 .novel li a:hover { color: var(--cinnabar); }
+.novel li em { margin-left: auto; font: .9rem/2 var(--sans); color: var(--cinnabar); white-space: nowrap; }
 .novel li span { min-width: 1.8em; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .chapter { max-width: 40rem; margin-inline: auto; padding: 3rem var(--gutter) 5rem; }
 .chapter header a { font: 1rem/1.6 var(--sans); color: var(--ink-2); }
 .chapter h1 { margin: 1rem 0 3rem; }
+.chapter header { position: relative; }
+.chapter .back { position: absolute; top: calc(100% + .6rem); left: 0; font: 1rem/1.6 var(--sans); color: var(--cinnabar); text-decoration: underline; text-underline-offset: .3em; }
+.chapter .prose > .here { position: relative; }
+.chapter .prose > .here::before { content: ""; position: absolute; inset: .4em auto .4em -.8rem; width: 3px; background: var(--cinnabar); }
 .chapter .prose { font-size: 1.18rem; line-height: 2; }
 .chapter .prose > * + * { margin-top: .85em; }
 .chapter .prose hr { width: 3rem; margin: 2.6em auto; border: 0; border-top: 1px solid var(--cinnabar); }
