@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 643" width="1600" height="643">
+<title>二百一十位在山剑仙，分在几家</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="643" fill="#f1e8d6"/>
+<text x="230.0" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >在山剑仙</text>
+<text x="830.0" y="195.0" font-size="20" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >眼下在城上</text>
+<text x="1150.0" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >山门</text>
+<line x1="60.0" y1="209.0" x2="1540.0" y2="209.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="249.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >柳门</text>
+<line x1="60.0" y1="261.0" x2="1540.0" y2="261.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,233.0h542.7q4,0 4,4v10.0q0,4 -4,4h-542.7z" fill="#2f2a24"/>
+<text x="784.7" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >58</text>
+<path d="M830.0,233.0h208.0q4,0 4,4v10.0q0,4 -4,4h-208.0z" fill="#9c3b2c"/>
+<text x="1050.0" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >9</text>
+<text x="1150.0" y="249.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >王都南郊</text>
+<text x="60.0" y="297.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >止戈堂</text>
+<line x1="60.0" y1="309.0" x2="1540.0" y2="309.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,281.0h429.6q4,0 4,4v10.0q0,4 -4,4h-429.6z" fill="#2f2a24"/>
+<text x="671.6" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >46</text>
+<path d="M830.0,281.0h160.9q4,0 4,4v10.0q0,4 -4,4h-160.9z" fill="#9c3b2c"/>
+<text x="1002.9" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >7</text>
+<text x="1150.0" y="297.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北口以西的荀山</text>
+<text x="60.0" y="345.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >炉山</text>
+<line x1="60.0" y1="357.0" x2="1540.0" y2="357.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,329.0h316.5q4,0 4,4v10.0q0,4 -4,4h-316.5z" fill="#2f2a24"/>
+<text x="558.5" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >34</text>
+<path d="M830.0,329.0h43.1q4,0 4,4v10.0q0,4 -4,4h-43.1z" fill="#9c3b2c"/>
+<text x="885.1" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2</text>
+<text x="1150.0" y="345.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >钧国铁炉城北</text>
+<text x="60.0" y="393.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >听潮崖</text>
+<line x1="60.0" y1="405.0" x2="1540.0" y2="405.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,377.0h250.5q4,0 4,4v10.0q0,4 -4,4h-250.5z" fill="#2f2a24"/>
+<text x="492.5" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >27</text>
+<path d="M830.0,377.0h19.6q4,0 4,4v10.0q0,4 -4,4h-19.6z" fill="#9c3b2c"/>
+<text x="861.6" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1</text>
+<text x="1150.0" y="393.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >长滩外的岬角</text>
+<text x="60.0" y="441.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >散寮</text>
+<line x1="60.0" y1="453.0" x2="1540.0" y2="453.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,425.0h194.0q4,0 4,4v10.0q0,4 -4,4h-194.0z" fill="#2f2a24"/>
+<text x="436.0" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >21</text>
+<path d="M830.0,425.0h90.2q4,0 4,4v10.0q0,4 -4,4h-90.2z" fill="#9c3b2c"/>
+<text x="932.2" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >4</text>
+<text x="1150.0" y="441.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >长堤驿</text>
+<text x="60.0" y="489.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >十几家小宗</text>
+<line x1="60.0" y1="501.0" x2="1540.0" y2="501.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M230.0,473.0h222.2q4,0 4,4v10.0q0,4 -4,4h-222.2z" fill="#2f2a24"/>
+<text x="464.2" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >24</text>
+<text x="830.0" y="489.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >多数不问</text>
+<text x="1150.0" y="489.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >散在中原与沿海</text>
+<line x1="60.0" y1="525.0" x2="1540.0" y2="525.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="557.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >合计在山 210 位，城上 23 位另算。柳门人最多，论自家在山的人数，最肯上城的是散寮。宗门的名字都是拟的。</text>
+<rect width="1600" height="643" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">二百一十位在山剑仙，分在几家</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">沙盘启动时。两栏各用各的尺</text>
+<text x="1550" y="615" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：诸国诸部 第十三节　由 tools/sandbox/charts.py 生成</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1510" width="1600" height="1510">
+<title>守城赋的来路与去路</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1510" fill="#f1e8d6"/>
+<rect x="780.0" y="275.0" width="30.0" height="646.4" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<text x="795.0" y="235.0" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >城上一年</text>
+<text x="795.0" y="261.0" font-size="20" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1,010 万两</text>
+<rect x="330.0" y="215.0" width="30.0" height="336.9" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<rect x="330.0" y="553.9" width="30.0" height="19.5" rx="0" fill="url(#mist)" stroke="#9c3b2c" stroke-width="1.5"/>
+<path d="M360.0,215.0C570.0,215.0 570.0,275.0 780.0,275.0v336.9C570.0,611.9 570.0,551.9 360.0,551.9z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="396.2" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >中原</text>
+<text x="316.0" y="420.2" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >额派 560，到了 526</text>
+<text x="316.0" y="442.2" font-size="18" fill="#9c3b2c" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >当年欠 34，旧欠 196</text>
+<rect x="330.0" y="639.4" width="30.0" height="167.6" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<rect x="330.0" y="809.0" width="30.0" height="3.2" rx="0" fill="url(#mist)" stroke="#9c3b2c" stroke-width="1.5"/>
+<path d="M360.0,639.4C570.0,639.4 570.0,611.9 780.0,611.9v167.6C570.0,779.5 570.0,807.0 360.0,807.0z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="727.8" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >白芦川</text>
+<text x="316.0" y="751.8" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >额派 270，到了 262</text>
+<text x="316.0" y="773.8" font-size="18" fill="#9c3b2c" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >当年欠 8，旧欠 48</text>
+<rect x="330.0" y="878.2" width="30.0" height="48.3" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<rect x="330.0" y="928.5" width="30.0" height="32.9" rx="0" fill="url(#mist)" stroke="#9c3b2c" stroke-width="1.5"/>
+<path d="M360.0,878.2C570.0,878.2 570.0,779.5 780.0,779.5v48.3C570.0,827.8 570.0,926.5 360.0,926.5z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="921.8" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >北方诸国</text>
+<text x="316.0" y="945.8" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >额派 130，到了 75</text>
+<text x="316.0" y="967.8" font-size="18" fill="#9c3b2c" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >当年欠 55，旧欠 318</text>
+<rect x="330.0" y="1027.4" width="30.0" height="25.6" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<rect x="330.0" y="1055.0" width="30.0" height="4.4" rx="0" fill="url(#mist)" stroke="#9c3b2c" stroke-width="1.5"/>
+<path d="M360.0,1027.4C570.0,1027.4 570.0,827.8 780.0,827.8v25.6C570.0,853.4 570.0,1053.0 360.0,1053.0z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="1045.4" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >沿海与山地</text>
+<text x="316.0" y="1069.4" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >额派 50，到了 40</text>
+<text x="316.0" y="1091.4" font-size="18" fill="#9c3b2c" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >当年欠 10，旧欠 58</text>
+<rect x="330.0" y="1125.4" width="30.0" height="42.9" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M360.0,1125.4C570.0,1125.4 570.0,853.4 780.0,853.4v42.9C570.0,896.2 570.0,1168.3 360.0,1168.3z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="1148.8" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >补解旧欠</text>
+<text x="316.0" y="1172.8" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >67</text>
+<rect x="330.0" y="1212.3" width="30.0" height="20.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M360.0,1212.3C570.0,1212.3 570.0,896.2 780.0,896.2v20.0C570.0,916.3 570.0,1232.3 360.0,1232.3z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="1224.3" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >城内税租</text>
+<text x="316.0" y="1248.3" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >31</text>
+<rect x="330.0" y="1276.3" width="30.0" height="5.1" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M360.0,1276.3C570.0,1276.3 570.0,916.3 780.0,916.3v5.1C570.0,921.4 570.0,1281.4 360.0,1281.4z" fill="#2f2a24" opacity="0.16"/>
+<text x="316.0" y="1288.3" font-size="24" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >当年新借</text>
+<text x="316.0" y="1312.3" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >8</text>
+<rect x="1190.0" y="215.0" width="30.0" height="358.4" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,275.0C1000.0,275.0 1000.0,215.0 1190.0,215.0v358.4C1000.0,573.4 1000.0,633.4 810.0,633.4z" fill="#2f2a24" opacity="0.16"/>
+<rect x="1190.0" y="551.6" width="30.0" height="21.8" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1190.0" y="549.6" width="30.0" height="2.0" rx="0" fill="#f1e8d6" stroke="none" stroke-width="1"/>
+<text x="1234.0" y="396.2" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >守军</text>
+<text x="1294.0" y="396.2" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >560</text>
+<text x="1234.0" y="420.2" font-size="18" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >其中名册空额 34</text>
+<rect x="1190.0" y="625.4" width="30.0" height="139.5" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,633.4C1000.0,633.4 1000.0,625.4 1190.0,625.4v139.5C1000.0,764.9 1000.0,772.9 810.0,772.9z" fill="#2f2a24" opacity="0.16"/>
+<rect x="1190.0" y="748.3" width="30.0" height="16.6" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1190.0" y="746.3" width="30.0" height="2.0" rx="0" fill="#f1e8d6" stroke="none" stroke-width="1"/>
+<text x="1234.0" y="697.2" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >土石河道</text>
+<text x="1342.0" y="697.2" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >218</text>
+<text x="1234.0" y="721.2" font-size="18" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >其中漏 26</text>
+<rect x="1190.0" y="816.9" width="30.0" height="64.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,772.9C1000.0,772.9 1000.0,816.9 1190.0,816.9v64.0C1000.0,880.9 1000.0,836.9 810.0,836.9z" fill="#2f2a24" opacity="0.16"/>
+<rect x="1190.0" y="875.8" width="30.0" height="5.1" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1190.0" y="873.8" width="30.0" height="2.0" rx="0" fill="#f1e8d6" stroke="none" stroke-width="1"/>
+<text x="1234.0" y="850.9" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >粮运</text>
+<text x="1294.0" y="850.9" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100</text>
+<text x="1234.0" y="874.9" font-size="18" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >其中漏 8</text>
+<rect x="1190.0" y="932.9" width="30.0" height="39.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,836.9C1000.0,836.9 1000.0,932.9 1190.0,932.9v39.0C1000.0,972.0 1000.0,876.0 810.0,876.0z" fill="#2f2a24" opacity="0.16"/>
+<text x="1234.0" y="954.4" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >抚恤借息</text>
+<text x="1342.0" y="954.4" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >61</text>
+<rect x="1190.0" y="1024.0" width="30.0" height="31.4" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,876.0C1000.0,876.0 1000.0,1024.0 1190.0,1024.0v31.4C1000.0,1055.3 1000.0,907.3 810.0,907.3z" fill="#2f2a24" opacity="0.16"/>
+<rect x="1190.0" y="1051.2" width="30.0" height="4.2" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1190.0" y="1049.2" width="30.0" height="2.0" rx="0" fill="#f1e8d6" stroke="none" stroke-width="1"/>
+<text x="1234.0" y="1041.6" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >剑砖</text>
+<text x="1294.0" y="1041.6" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >49</text>
+<text x="1234.0" y="1065.6" font-size="18" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >其中漏 6.5</text>
+<rect x="1190.0" y="1107.3" width="30.0" height="14.1" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<path d="M810.0,907.3C1000.0,907.3 1000.0,1107.3 1190.0,1107.3v14.1C1000.0,1121.4 1000.0,921.4 810.0,921.4z" fill="#2f2a24" opacity="0.16"/>
+<text x="1234.0" y="1119.3" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >剑仙薪养</text>
+<text x="1342.0" y="1119.3" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >22</text>
+<text x="345.0" y="175.0" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >谁出</text>
+<text x="1205.0" y="175.0" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >花在哪里</text>
+<text x="345.0" y="201.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >万两</text>
+<text x="1205.0" y="201.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >万两</text>
+<line x1="60.0" y1="1350.3" x2="1540.0" y2="1350.3" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="1388.3" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >斜纹框是当年没解到的。红块是漏掉的，四项合约 74.5 万两，不到守城赋一成，最大一处在军饷名册。剑砖只占 49 万两，漏 6.5 万。诸国旧欠共 620 万两，北方诸国</text>
+<text x="60.0" y="1418.3" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >占 318。营造司另欠领修家与钱庄 380 万两，其中萧家经手 128。白芦川那一份里有 110 万两可用米抵。</text>
+<rect width="1600" height="1510" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">守城赋的来路与去路</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">平年一年约 1,010 万两。左边谁出、到了多少，右边花在哪里、哪里在漏</text>
+<text x="1550" y="1482" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">数据：营造.json 守城赋、全城漏银、营造司债；锚点.json 守城赋细目。单位：万两。　由 tools/sandbox/plates.py 生成</text>
+</svg>

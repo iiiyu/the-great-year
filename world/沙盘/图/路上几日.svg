@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1143" width="1600" height="1143">
+<title>同一段路，各要走几日</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1143" fill="#f1e8d6"/>
+<text x="60.0" y="185.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一　中城到王都，1,943 公里</text>
+<line x1="60.0" y1="195.0" x2="421.8" y2="195.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="280.0" y="235.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一日走多少</text>
+<text x="540.0" y="235.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >走到要几日</text>
+<line x1="60.0" y1="249.0" x2="1540.0" y2="249.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="283.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >军报急递</text>
+<line x1="60.0" y1="295.0" x2="1540.0" y2="295.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="283.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >300 km</text>
+<path d="M540.0,267.0h27.2q4,0 4,4v10.0q0,4 -4,4h-27.2z" fill="#2f2a24"/>
+<text x="579.2" y="283.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >6.5</text>
+<text x="60.0" y="325.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >寻常批文</text>
+<line x1="60.0" y1="337.0" x2="1540.0" y2="337.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="325.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100 至 150 km</text>
+<path d="M540.0,309.0h74.0q4,0 4,4v10.0q0,4 -4,4h-74.0z" fill="#2f2a24"/>
+<text x="626.0" y="325.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >16</text>
+<text x="60.0" y="367.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一人一骑良马</text>
+<line x1="60.0" y1="379.0" x2="1540.0" y2="379.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="367.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >75 km</text>
+<path d="M540.0,351.0h120.8q4,0 4,4v10.0q0,4 -4,4h-120.8z" fill="#2f2a24"/>
+<text x="672.8" y="367.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >26</text>
+<text x="60.0" y="409.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >商队</text>
+<line x1="60.0" y1="421.0" x2="1540.0" y2="421.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="409.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >25 km</text>
+<path d="M540.0,393.0h370.4q4,0 4,4v10.0q0,4 -4,4h-370.4z" fill="#2f2a24"/>
+<text x="922.4" y="409.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >78</text>
+<text x="60.0" y="451.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >军队</text>
+<line x1="60.0" y1="463.0" x2="1540.0" y2="463.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="451.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20 km</text>
+<path d="M540.0,435.0h464.0q4,0 4,4v10.0q0,4 -4,4h-464.0z" fill="#2f2a24"/>
+<text x="1016.0" y="451.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >97</text>
+<text x="60.0" y="493.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >牛群</text>
+<line x1="60.0" y1="505.0" x2="1540.0" y2="505.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="493.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15 km</text>
+<path d="M540.0,477.0h620.1q4,0 4,4v10.0q0,4 -4,4h-620.1z" fill="#2f2a24"/>
+<text x="1172.1" y="493.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >130</text>
+<text x="60.0" y="535.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >举族迁徙</text>
+<line x1="60.0" y1="547.0" x2="1540.0" y2="547.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="280.0" y="535.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >10 km</text>
+<path d="M540.0,519.0h932.1q4,0 4,4v10.0q0,4 -4,4h-932.1z" fill="#2f2a24"/>
+<text x="1484.1" y="535.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >194</text>
+<text x="60.0" y="603.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二　一条消息，要几日</text>
+<line x1="60.0" y1="613.0" x2="340.0" y2="613.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="450.0" y="653.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >怎么走</text>
+<text x="760.0" y="653.0" font-size="20" fill="#1b7aa3" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >几日</text>
+<line x1="60.0" y1="667.0" x2="1540.0" y2="667.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="701.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >湖口断水，报到下津</text>
+<line x1="60.0" y1="713.0" x2="1540.0" y2="713.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="701.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >羽信，天好</text>
+<path d="M760.0,685.0h128.2q4,0 4,4v10.0q0,4 -4,4h-128.2z" fill="#1b7aa3"/>
+<text x="900.2" y="701.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >24</text>
+<text x="60.0" y="743.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >湖口断水，报到下津</text>
+<line x1="60.0" y1="755.0" x2="1540.0" y2="755.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="743.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >沿河船</text>
+<path d="M760.0,727.0h502.8q4,0 4,4v10.0q0,4 -4,4h-502.8z" fill="#1b7aa3"/>
+<text x="1274.8" y="743.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >92</text>
+<text x="60.0" y="785.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >下津到谷口</text>
+<line x1="60.0" y1="797.0" x2="1540.0" y2="797.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="785.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >良马</text>
+<path d="M760.0,769.0h144.7q4,0 4,4v10.0q0,4 -4,4h-144.7z" fill="#1b7aa3"/>
+<text x="916.7" y="785.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >27</text>
+<text x="60.0" y="827.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >下津到东角</text>
+<line x1="60.0" y1="839.0" x2="1540.0" y2="839.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="827.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >商旅</text>
+<path d="M760.0,811.0h166.8q4,0 4,4v10.0q0,4 -4,4h-166.8z" fill="#1b7aa3"/>
+<text x="938.8" y="827.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >31</text>
+<text x="60.0" y="869.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >东角到中城，再到王都</text>
+<line x1="60.0" y1="881.0" x2="1540.0" y2="881.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="869.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >独行，换急递</text>
+<path d="M760.0,853.0h89.6q4,0 4,4v10.0q0,4 -4,4h-89.6z" fill="#1b7aa3"/>
+<text x="861.6" y="869.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >17</text>
+<text x="60.0" y="911.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >赤湾到东角</text>
+<line x1="60.0" y1="923.0" x2="1540.0" y2="923.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="911.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >顺风船</text>
+<path d="M760.0,895.0h172.3q4,0 4,4v10.0q0,4 -4,4h-172.3z" fill="#1b7aa3"/>
+<text x="944.3" y="911.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >32</text>
+<text x="60.0" y="953.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >王都问遍五国，有回音</text>
+<line x1="60.0" y1="965.0" x2="1540.0" y2="965.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<text x="450.0" y="953.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >急递到松冈，再换良马</text>
+<path d="M760.0,937.0h712.1q4,0 4,4v10.0q0,4 -4,4h-712.1z" fill="#1b7aa3"/>
+<text x="1484.1" y="953.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >130</text>
+<line x1="60.0" y1="989.0" x2="1540.0" y2="989.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="1021.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >上半是照每日里程除出来的，路程一样，只比快慢，牛群、举族并不真走这条路。批文按一日 120 公里算。</text>
+<text x="60.0" y="1057.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >王都问遍五国那一条是约数，议事的日子另算。</text>
+<rect width="1600" height="1143" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">同一段路，各要走几日</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">快的一旬不到，慢的要半年</text>
+<text x="1550" y="1115" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：锚点参数 第二节「谁在走」、山川水文 第三节、诸国诸部 第九节　由 tools/sandbox/charts.py 生成</text>
+</svg>

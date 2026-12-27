@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 803" width="1600" height="803">
+<title>六族各吃多少</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="803" fill="#f1e8d6"/>
+<text x="60.0" y="241.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >角族</text>
+<rect x="220.0" y="215.0" width="385.7" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<rect x="607.7" y="215.0" width="712.3" height="36.0" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="1332.0" y="241.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >7.7 石，人族的 2.87 倍</text>
+<text x="60.0" y="303.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >鳞族</text>
+<rect x="220.0" y="277.0" width="385.7" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<rect x="607.7" y="277.0" width="140.9" height="36.0" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="760.6" y="303.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3.7 石，人族的 1.37 倍</text>
+<text x="60.0" y="365.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >林族</text>
+<rect x="220.0" y="339.0" width="385.7" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<rect x="607.7" y="339.0" width="83.7" height="36.0" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="703.4" y="365.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3.3 石，人族的 1.21 倍</text>
+<text x="60.0" y="427.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >人族</text>
+<rect x="220.0" y="401.0" width="385.7" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="617.7" y="427.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2.7 石，人族的 1.00 倍</text>
+<text x="60.0" y="489.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >泽族</text>
+<rect x="220.0" y="463.0" width="357.1" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="617.7" y="489.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2.5 石，人族的 0.94 倍</text>
+<text x="60.0" y="551.0" font-size="24" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >羽族</text>
+<rect x="220.0" y="525.0" width="285.7" height="36.0" rx="3" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="617.7" y="551.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2 石，人族的 0.73 倍</text>
+<line x1="605.7" y1="201.0" x2="605.7" y2="587.0" stroke="#2f2a24" stroke-width="1.6" stroke-dasharray="7 5" stroke-linecap="round"/>
+<text x="613.7" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >粮账每人一律记 2.7 石谷物</text>
+<rect x="220.0" y="601.0" width="26.0" height="18.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="256.0" y="617.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >账上的谷物管得住</text>
+<rect x="480.0" y="601.0" width="26.0" height="18.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="516.0" y="617.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >账外的乳、肉、鱼和山货</text>
+<line x1="60.0" y1="649.0" x2="1540.0" y2="649.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="681.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >角族一年折米 7.7 石，账上只有 2.7 石谷物，余下 5.0 石靠乳和肉。没了牲口，就要照三口发粮。</text>
+<text x="60.0" y="717.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >照体重中数的四分之三次方推。羽族、泽族吃得比账上少。</text>
+<text x="1540.0" y="82.0" font-size="20" fill="#9c3b2c" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >裁定用，角色至多知道一部分</text>
+<rect width="1600" height="803" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">六族各吃多少</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">灰条在账上，红条在账外</text>
+<text x="1550" y="775" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：族群与生活 第一节　由 tools/sandbox/charts.py 生成</text>
+</svg>

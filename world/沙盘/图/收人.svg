@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 958" width="1600" height="958">
+<title>容得下、肯收、养得住，是三个数</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="958" fill="#f1e8d6"/>
+<rect x="250.0" y="178.0" width="22.0" height="16.0" rx="0" fill="#cdbfa4" stroke="none" stroke-width="1"/>
+<text x="280.0" y="193.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >容得下</text>
+<rect x="390.0" y="178.0" width="22.0" height="16.0" rx="0" fill="#1b7aa3" stroke="none" stroke-width="1"/>
+<text x="420.0" y="193.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三年肯收</text>
+<rect x="560.0" y="178.0" width="22.0" height="16.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="590.0" y="193.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >自家粮养得住</text>
+<text x="1540.0" y="193.0" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >万人　容得下 ／ 肯收 ／ 养得住</text>
+<text x="234.0" y="242.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >渠</text>
+<path d="M250.0,214.0h996.0q4,0 4,4v32.0q0,4 -4,4h-996.0z" fill="#cdbfa4"/>
+<path d="M250.0,218.0h496.0q4,0 4,4v7.0q0,4 -4,4h-496.0z" fill="#1b7aa3"/>
+<path d="M250.0,236.0h387.7q4,0 4,4v7.0q0,4 -4,4h-387.7z" fill="#9c3b2c"/>
+<text x="1540.0" y="242.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >240 ／ 120 ／ 94</text>
+<text x="234.0" y="296.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >栎</text>
+<path d="M250.0,268.0h496.0q4,0 4,4v32.0q0,4 -4,4h-496.0z" fill="#cdbfa4"/>
+<path d="M250.0,272.0h141.8q4,0 4,4v7.0q0,4 -4,4h-141.8z" fill="#1b7aa3"/>
+<path d="M250.0,290.0h121.0q4,0 4,4v7.0q0,4 -4,4h-121.0z" fill="#9c3b2c"/>
+<text x="1540.0" y="296.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >120 ／ 35 ／ 30</text>
+<text x="234.0" y="350.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >苍</text>
+<path d="M250.0,322.0h579.3q4,0 4,4v32.0q0,4 -4,4h-579.3z" fill="#cdbfa4"/>
+<path d="M250.0,326.0h58.5q4,0 4,4v7.0q0,4 -4,4h-58.5z" fill="#1b7aa3"/>
+<path d="M250.0,344.0h58.5q4,0 4,4v7.0q0,4 -4,4h-58.5z" fill="#9c3b2c"/>
+<text x="1540.0" y="350.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >140 ／ 15 ／ 15</text>
+<text x="234.0" y="404.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >汀</text>
+<path d="M250.0,376.0h162.7q4,0 4,4v32.0q0,4 -4,4h-162.7z" fill="#cdbfa4"/>
+<path d="M250.0,380.0h79.3q4,0 4,4v7.0q0,4 -4,4h-79.3z" fill="#1b7aa3"/>
+<path d="M250.0,398.0h58.5q4,0 4,4v7.0q0,4 -4,4h-58.5z" fill="#9c3b2c"/>
+<text x="1540.0" y="404.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >40 ／ 20 ／ 15</text>
+<text x="234.0" y="458.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >谷口诸部</text>
+<path d="M250.0,430.0h246.0q4,0 4,4v32.0q0,4 -4,4h-246.0z" fill="#cdbfa4"/>
+<path d="M250.0,434.0h162.7q4,0 4,4v7.0q0,4 -4,4h-162.7z" fill="#1b7aa3"/>
+<path d="M250.0,452.0h16.8q4,0 4,4v7.0q0,4 -4,4h-16.8z" fill="#9c3b2c"/>
+<text x="1540.0" y="458.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >60 ／ 40 ／ 5</text>
+<text x="234.0" y="512.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >东海商盟</text>
+<path d="M250.0,488.0h183.5q4,0 4,4v7.0q0,4 -4,4h-183.5z" fill="#1b7aa3"/>
+<path d="M250.0,506.0h183.5q4,0 4,4v7.0q0,4 -4,4h-183.5z" fill="#9c3b2c"/>
+<text x="1540.0" y="512.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >未核 ／ 45 ／ 45</text>
+<text x="234.0" y="566.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >湖上</text>
+<path d="M250.0,542.0h16.8q4,0 4,4v7.0q0,4 -4,4h-16.8z" fill="#1b7aa3"/>
+<path d="M250.0,560.0h16.8q4,0 4,4v7.0q0,4 -4,4h-16.8z" fill="#9c3b2c"/>
+<text x="1540.0" y="566.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >未核 ／ 5 ／ 5</text>
+<text x="234.0" y="620.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >北方五国</text>
+<text x="260.0" y="619.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >眼下 0，付钱后 45</text>
+<text x="1540.0" y="620.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >每年 15 ／ 0 ／ 晏朝供粮</text>
+<text x="234.0" y="674.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >白芦川</text>
+<text x="260.0" y="673.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一个不收</text>
+<text x="1540.0" y="674.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三年 40 ／ 0 ／ 不缺粮</text>
+<text x="234.0" y="728.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >长城</text>
+<path d="M250.0,704.0h4.3q4,0 4,4v7.0q0,4 -4,4h-4.3z" fill="#1b7aa3"/>
+<path d="M250.0,722.0h4.3q4,0 4,4v7.0q0,4 -4,4h-4.3z" fill="#9c3b2c"/>
+<text x="1540.0" y="728.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >临时 8 ／ 2 ／ 2</text>
+<line x1="250.0" y1="208.0" x2="250.0" y2="750.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="60.0" y1="774.0" x2="1540.0" y2="774.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="806.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十处合起来，眼下三年肯收 282 万。渠国地方最大，肯收一半，粮只养得住四成。白芦川粮最多，公开一个不收。北方五国要晏朝先立册付钱，眼下是零，付了钱三</text>
+<text x="60.0" y="836.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >年收 45 万。下津肯收四十万、镜口十五万，都在大河流域以内，收的是上游来的人，不算走出去的去处，不列。</text>
+<text x="60.0" y="872.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >容得下一栏有几处没核过，或只按年、按季算，图上不画底条，数照原文写在右边。</text>
+<text x="1540.0" y="82.0" font-size="20" fill="#9c3b2c" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >裁定用，角色至多知道一部分</text>
+<rect width="1600" height="958" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">容得下、肯收、养得住，是三个数</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">沙盘启动时各家自己的打算，没有谈过</text>
+<text x="1550" y="930" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：诸国诸部 第十一节　由 tools/sandbox/charts.py 生成</text>
+</svg>

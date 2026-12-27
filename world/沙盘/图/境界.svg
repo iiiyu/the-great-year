@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1051" width="1600" height="1051">
+<title>一境到绝顶，差在哪里</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1051" fill="#f1e8d6"/>
+<text x="210.0" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >份数</text>
+<text x="380.0" y="195.0" font-size="20" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >能用的储能</text>
+<text x="670.0" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >爆发功率</text>
+<text x="900.0" y="195.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >近身一击</text>
+<text x="1130.0" y="195.0" font-size="20" fill="#1b7aa3" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >感知熟剑</text>
+<text x="1330.0" y="195.0" font-size="20" fill="#1b7aa3" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >隔空御物</text>
+<line x1="60.0" y1="209.0" x2="1540.0" y2="209.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="249.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一境</text>
+<line x1="60.0" y1="261.0" x2="1540.0" y2="261.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,233.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#8d8272"/>
+<text x="220.0" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3</text>
+<path d="M380.0,233.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#9c3b2c"/>
+<text x="390.0" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2 kJ</text>
+<path d="M670.0,233.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#2f2a24"/>
+<text x="680.0" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1 kW</text>
+<path d="M900.0,233.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#2f2a24"/>
+<text x="910.0" y="249.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1 kJ</text>
+<text x="1130.0" y="249.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >须接触</text>
+<text x="1330.0" y="249.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不能</text>
+<text x="60.0" y="297.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二境</text>
+<line x1="60.0" y1="309.0" x2="1540.0" y2="309.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,281.0h1.7q1.69728,0 1.69728,1.69728v14.6q0,1.69728 -1.69728,1.69728h-1.7z" fill="#8d8272"/>
+<text x="221.4" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >12</text>
+<path d="M380.0,281.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#9c3b2c"/>
+<text x="390.0" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >39 kJ</text>
+<path d="M670.0,281.0h1.4q1.3834,0 1.3834,1.3834v15.2q0,1.3834 -1.3834,1.3834h-1.4z" fill="#2f2a24"/>
+<text x="680.8" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3 kW</text>
+<path d="M900.0,281.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#2f2a24"/>
+<text x="910.0" y="297.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >5 kJ</text>
+<text x="1130.0" y="297.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >须接触</text>
+<text x="1330.0" y="297.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不能</text>
+<text x="60.0" y="345.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >三境</text>
+<line x1="60.0" y1="357.0" x2="1540.0" y2="357.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,329.0h4.5q4,0 4,4v10.0q0,4 -4,4h-4.5z" fill="#8d8272"/>
+<text x="226.5" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30</text>
+<path d="M380.0,329.0h1.9q1.9188,0 1.9188,1.9188v14.2q0,1.9188 -1.9188,1.9188h-1.9z" fill="#9c3b2c"/>
+<text x="391.8" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >240 kJ</text>
+<path d="M670.0,329.0h3.7q3.689066666666667,0 3.689066666666667,3.689066666666667v10.6q0,3.689066666666667 -3.689066666666667,3.689066666666667h-3.7z" fill="#2f2a24"/>
+<text x="685.4" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >8 kW</text>
+<path d="M900.0,329.0h1.0q1.0,0 1.0,1.0v16.0q0,1.0 -1.0,1.0h-1.0z" fill="#2f2a24"/>
+<text x="910.0" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20 kJ</text>
+<path d="M1130.0,329.0h1.7q1.665,0 1.665,1.665v14.7q0,1.665 -1.665,1.665h-1.7z" fill="#1b7aa3"/>
+<text x="1141.3" y="345.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30 m</text>
+<text x="1330.0" y="345.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不能</text>
+<text x="60.0" y="393.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >四境</text>
+<line x1="60.0" y1="405.0" x2="1540.0" y2="405.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,377.0h11.6q4,0 4,4v10.0q0,4 -4,4h-11.6z" fill="#8d8272"/>
+<text x="233.6" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >55</text>
+<path d="M380.0,377.0h12.9q4,0 4,4v10.0q0,4 -4,4h-12.9z" fill="#9c3b2c"/>
+<text x="404.9" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1.06 MJ</text>
+<path d="M670.0,377.0h14.4q4,0 4,4v10.0q0,4 -4,4h-14.4z" fill="#2f2a24"/>
+<text x="696.4" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20 kW</text>
+<path d="M900.0,377.0h5.2q4,0 4,4v10.0q0,4 -4,4h-5.2z" fill="#2f2a24"/>
+<text x="917.2" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100 kJ</text>
+<path d="M1130.0,377.0h7.1q4,0 4,4v10.0q0,4 -4,4h-7.1z" fill="#1b7aa3"/>
+<text x="1149.1" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100 m</text>
+<path d="M1330.0,377.0h21.8q4,0 4,4v10.0q0,4 -4,4h-21.8z" fill="#1b7aa3"/>
+<text x="1363.8" y="393.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30 m</text>
+<text x="60.0" y="441.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >五境初登</text>
+<line x1="60.0" y1="453.0" x2="1540.0" y2="453.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,425.0h24.3q4,0 4,4v10.0q0,4 -4,4h-24.3z" fill="#8d8272"/>
+<text x="246.3" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100</text>
+<path d="M380.0,425.0h47.2q4,0 4,4v10.0q0,4 -4,4h-47.2z" fill="#9c3b2c"/>
+<text x="439.2" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3.2 MJ</text>
+<path d="M670.0,425.0h32.9q4,0 4,4v10.0q0,4 -4,4h-32.9z" fill="#2f2a24"/>
+<text x="714.9" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >40 kW</text>
+<path d="M900.0,425.0h23.7q4,0 4,4v10.0q0,4 -4,4h-23.7z" fill="#2f2a24"/>
+<text x="935.7" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >300 kJ</text>
+<path d="M1130.0,425.0h40.4q4,0 4,4v10.0q0,4 -4,4h-40.4z" fill="#1b7aa3"/>
+<text x="1182.4" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >400 m</text>
+<path d="M1330.0,425.0h64.8q4,0 4,4v10.0q0,4 -4,4h-64.8z" fill="#1b7aa3"/>
+<text x="1406.8" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >80 m</text>
+<text x="60.0" y="489.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >五境成熟</text>
+<line x1="60.0" y1="501.0" x2="1540.0" y2="501.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,473.0h52.6q4,0 4,4v10.0q0,4 -4,4h-52.6z" fill="#8d8272"/>
+<text x="274.6" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >200</text>
+<path d="M380.0,473.0h98.3q4,0 4,4v10.0q0,4 -4,4h-98.3z" fill="#9c3b2c"/>
+<text x="490.3" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >6.4 MJ</text>
+<path d="M670.0,473.0h51.3q4,0 4,4v10.0q0,4 -4,4h-51.3z" fill="#2f2a24"/>
+<text x="733.3" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >60 kW</text>
+<path d="M900.0,473.0h42.1q4,0 4,4v10.0q0,4 -4,4h-42.1z" fill="#2f2a24"/>
+<text x="954.1" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >500 kJ</text>
+<path d="M1130.0,473.0h51.5q4,0 4,4v10.0q0,4 -4,4h-51.5z" fill="#1b7aa3"/>
+<text x="1193.5" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >500 m</text>
+<path d="M1330.0,473.0h82.0q4,0 4,4v10.0q0,4 -4,4h-82.0z" fill="#1b7aa3"/>
+<text x="1424.0" y="489.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100 m</text>
+<text x="60.0" y="537.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >当世绝顶</text>
+<line x1="60.0" y1="549.0" x2="1540.0" y2="549.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,521.0h102.1q4,0 4,4v10.0q0,4 -4,4h-102.1z" fill="#8d8272"/>
+<text x="324.1" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >375</text>
+<path d="M380.0,521.0h187.9q4,0 4,4v10.0q0,4 -4,4h-187.9z" fill="#9c3b2c"/>
+<text x="579.9" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >12 MJ</text>
+<path d="M670.0,521.0h134.3q4,0 4,4v10.0q0,4 -4,4h-134.3z" fill="#2f2a24"/>
+<text x="816.3" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >150 kW</text>
+<path d="M900.0,521.0h134.3q4,0 4,4v10.0q0,4 -4,4h-134.3z" fill="#2f2a24"/>
+<text x="1046.3" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1.5 MJ</text>
+<path d="M1130.0,521.0h107.0q4,0 4,4v10.0q0,4 -4,4h-107.0z" fill="#1b7aa3"/>
+<text x="1249.0" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1 km</text>
+<path d="M1330.0,521.0h125.0q4,0 4,4v10.0q0,4 -4,4h-125.0z" fill="#1b7aa3"/>
+<text x="1467.0" y="537.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >150 m</text>
+<text x="60.0" y="605.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >人族各境在世的人</text>
+<line x1="60.0" y1="615.0" x2="284.0" y2="615.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="210.0" y="655.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >人</text>
+<line x1="60.0" y1="669.0" x2="1540.0" y2="669.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="701.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一境</text>
+<line x1="60.0" y1="713.0" x2="1540.0" y2="713.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,685.0h1064.5q4,0 4,4v10.0q0,4 -4,4h-1064.5z" fill="#8d8272"/>
+<text x="1286.5" y="701.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >60 万</text>
+<text x="60.0" y="741.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二境</text>
+<line x1="60.0" y1="753.0" x2="1540.0" y2="753.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,725.0h263.1q4,0 4,4v10.0q0,4 -4,4h-263.1z" fill="#8d8272"/>
+<text x="485.1" y="741.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15 万</text>
+<text x="60.0" y="781.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >三境</text>
+<line x1="60.0" y1="793.0" x2="1540.0" y2="793.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,765.0h49.4q4,0 4,4v10.0q0,4 -4,4h-49.4z" fill="#8d8272"/>
+<text x="271.4" y="781.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3 万</text>
+<text x="60.0" y="821.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >四境</text>
+<line x1="60.0" y1="833.0" x2="1540.0" y2="833.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,805.0h8.5q4,0 4,4v10.0q0,4 -4,4h-8.5z" fill="#8d8272"/>
+<text x="230.5" y="821.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >7,000</text>
+<text x="60.0" y="861.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >五境</text>
+<line x1="60.0" y1="873.0" x2="1540.0" y2="873.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M210.0,845.0h1.4q1.4246666666666665,0 1.4246666666666665,1.4246666666666665v15.2q0,1.4246666666666665 -1.4246666666666665,1.4246666666666665h-1.4z" fill="#8d8272"/>
+<text x="220.8" y="861.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1,600，其中剑仙 1,200</text>
+<line x1="60.0" y1="897.0" x2="1540.0" y2="897.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="929.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >份数从一境到绝顶涨一百多倍，能用的储能涨六千倍。低境的人身上有细丝，大半还使不动。</text>
+<text x="60.0" y="965.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >条是照原数画的，没有取对数，所以低处的几条短得几乎看不见。那正是差距的样子。</text>
+<text x="1540.0" y="82.0" font-size="20" fill="#9c3b2c" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >裁定用，角色至多知道一部分</text>
+<rect width="1600" height="1051" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">一境到绝顶，差在哪里</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">每栏各用各的尺，同一栏里可以比</text>
+<text x="1550" y="1023" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：锚点参数 第四节、第六节　由 tools/sandbox/charts.py 生成</text>
+</svg>

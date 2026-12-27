@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 866" width="1600" height="866">
+<title>七十来年里，湖少收了多少水</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="866" fill="#f1e8d6"/>
+<rect x="130.0" y="263.2" width="170.0" height="396.8" rx="0" fill="#1b7aa3" stroke="none" stroke-width="1"/>
+<text x="215.0" y="249.2" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >124</text>
+<text x="215.0" y="692.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >从前一年进湖</text>
+<line x1="300.0" y1="263.2" x2="590.0" y2="263.2" stroke="#7b7061" stroke-width="1" stroke-dasharray="4 5" stroke-linecap="round"/>
+<rect x="420.0" y="263.2" width="170.0" height="12.8" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="505.0" y="308.0" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >−4</text>
+<text x="505.0" y="692.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >日照慢慢减弱</text>
+<text x="505.0" y="720.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >人能改吗：不能</text>
+<line x1="590.0" y1="276.0" x2="880.0" y2="276.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="4 5" stroke-linecap="round"/>
+<rect x="710.0" y="276.0" width="170.0" height="54.4" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<text x="795.0" y="362.4" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >−17</text>
+<text x="795.0" y="692.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >湖东草木退化，雨往海边缩</text>
+<text x="795.0" y="720.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >人能改吗：几十年里很难</text>
+<line x1="880.0" y1="330.4" x2="1170.0" y2="330.4" stroke="#7b7061" stroke-width="1" stroke-dasharray="4 5" stroke-linecap="round"/>
+<rect x="1000.0" y="330.4" width="170.0" height="28.8" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="1085.0" y="391.2" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >−9</text>
+<text x="1085.0" y="692.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >上游新垦田引水</text>
+<text x="1085.0" y="720.0" font-size="18" fill="#9c3b2c" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >人能改吗：能</text>
+<line x1="1170.0" y1="359.2" x2="1390.0" y2="359.2" stroke="#7b7061" stroke-width="1" stroke-dasharray="4 5" stroke-linecap="round"/>
+<rect x="1290.0" y="359.2" width="170.0" height="300.8" rx="0" fill="#1b7aa3" stroke="none" stroke-width="1"/>
+<text x="1375.0" y="345.2" font-size="26" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >94</text>
+<text x="1375.0" y="692.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >如今一年进湖</text>
+<line x1="60.0" y1="660.0" x2="1540.0" y2="660.0" stroke="#2f2a24" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="60.0" y1="748.0" x2="1540.0" y2="748.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="780.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >河水和落在湖面上的雨加在一起算。三项里只有新垦田引水是人眼下改得动的，那些田也救过许多逃荒的人。份额是创作取值。</text>
+<text x="1540.0" y="82.0" font-size="20" fill="#9c3b2c" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >裁定用，角色至多知道一部分</text>
+<rect width="1600" height="866" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">七十来年里，湖少收了多少水</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">入湖河水加湖面降雨，立方公里每年</text>
+<text x="1550" y="838" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：山川水文 第四节「近百年为什么陡」　由 tools/sandbox/charts.py 生成</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 662" width="1600" height="662">
+<title>一个哨兵，多远能觉出人来</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="662" fill="#f1e8d6"/>
+<text x="60.0" y="190.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >被望见</text>
+<line x1="60.0" y1="200.0" x2="144.0" y2="200.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="335.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >白昼</text>
+<text x="505.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >有月</text>
+<text x="675.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >无月或阴</text>
+<text x="236.0" y="294.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >五十米内</text>
+<rect x="251.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="251.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.96"/>
+<text x="335.0" y="294.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >95%</text>
+<rect x="421.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="421.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.65"/>
+<text x="505.0" y="294.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >60%</text>
+<rect x="591.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="591.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.25"/>
+<text x="675.0" y="294.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15%</text>
+<text x="236.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >五十到二百米</text>
+<rect x="251.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="251.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.82"/>
+<text x="335.0" y="352.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >80%</text>
+<rect x="421.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="421.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.34"/>
+<text x="505.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >25%</text>
+<rect x="591.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="591.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.15"/>
+<text x="675.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3%</text>
+<text x="236.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >二百到五百米</text>
+<rect x="251.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="251.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.47"/>
+<text x="335.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >40%</text>
+<rect x="421.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="421.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="505.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >5%</text>
+<rect x="591.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="675.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<text x="236.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >五百米到两公里</text>
+<rect x="251.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="251.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.21"/>
+<text x="335.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >10%</text>
+<rect x="421.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="505.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<rect x="591.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="675.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<text x="830.0" y="190.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >被听见</text>
+<line x1="830.0" y1="200.0" x2="914.0" y2="200.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1105.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >潜行</text>
+<text x="1275.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >行军、攀爬</text>
+<text x="1445.0" y="246.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >打桩、凿石</text>
+<text x="1006.0" y="294.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三十米内</text>
+<rect x="1021.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1021.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.38"/>
+<text x="1105.0" y="294.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30%</text>
+<rect x="1191.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1191.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.82"/>
+<text x="1275.0" y="294.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >80%</text>
+<rect x="1361.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1361.0" y="259.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="1.0"/>
+<text x="1445.0" y="294.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >100%</text>
+<text x="1006.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三十到一百米</text>
+<rect x="1021.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1021.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.16"/>
+<text x="1105.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >5%</text>
+<rect x="1191.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1191.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.47"/>
+<text x="1275.0" y="352.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >40%</text>
+<rect x="1361.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1361.0" y="317.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.96"/>
+<text x="1445.0" y="352.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >95%</text>
+<text x="1006.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一百到三百米</text>
+<rect x="1021.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="1105.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<rect x="1191.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1191.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.21"/>
+<text x="1275.0" y="410.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >10%</text>
+<rect x="1361.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1361.0" y="375.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.74"/>
+<text x="1445.0" y="410.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >70%</text>
+<text x="1006.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三百米到一公里</text>
+<rect x="1021.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="1105.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<rect x="1191.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<text x="1275.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >不会</text>
+<rect x="1361.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#f1e8d6" stroke="#cdbfa4" stroke-width="1"/>
+<rect x="1361.0" y="433.0" width="168.0" height="56.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.3"/>
+<text x="1445.0" y="468.0" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20%</text>
+<line x1="60.0" y1="508.0" x2="1540.0" y2="508.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="540.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >按十来个人、不点火算，每个时辰或每挪一段路掷一回，望与听各掷。没有月亮的夜里，过了五十米几乎望不见，打桩凿石的动静，三百米到一公里还有两成听得见。</text>
+<text x="60.0" y="576.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >哨困了、欠着饷或正换班，减半。报过警的一夜，乘一倍半。</text>
+<text x="1540.0" y="82.0" font-size="20" fill="#9c3b2c" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >裁定用，角色至多知道一部分</text>
+<rect width="1600" height="662" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">一个哨兵，多远能觉出人来</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">颜色越深，越容易被发觉</text>
+<text x="1550" y="634" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：修行细则 附「伤亡结算」第六条　由 tools/sandbox/charts.py 生成</text>
+</svg>

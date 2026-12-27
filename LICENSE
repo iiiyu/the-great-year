@@ -1,0 +1,7 @@
+这个仓库分部分授权，没有一份授权管得了全部。细则见 LICENSING.md。
+This repository is licensed in parts. See LICENSING.md.
+
+  kit/ tools/ site/ .github/                     MIT               LICENSES/MIT.txt
+  world/ stories/ works/art/ works/film/ 等      CC BY-NC-SA 4.0   LICENSES/CC-BY-NC-SA-4.0.txt
+  works/novels/                                  CC BY-NC-ND 4.0   LICENSES/CC-BY-NC-ND-4.0.txt
+  《大椿》、The Great Year 与标识                保留 / reserved

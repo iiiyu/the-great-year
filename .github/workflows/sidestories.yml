@@ -1,0 +1,17 @@
+# 只查登记卡。没有密钥，没有写权限，不调用任何 AI。
+# 不要改成 pull_request_target：那会让外来的 PR 碰到主仓库的权限。
+name: 旁传登记
+on:
+  pull_request:
+    paths: ["sidestories/**", "kit/check_sidestories.py"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 kit/check_sidestories.py

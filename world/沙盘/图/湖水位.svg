@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1190" width="1600" height="1190">
+<title>天镜湖水尺</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1190" fill="#f1e8d6"/>
+<text x="110.0" y="180.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一　每年最高水位，比旧坎坎顶高多少</text>
+<line x1="110.0" y1="190.0" x2="586.0" y2="190.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<rect x="1250.0" y="230.0" width="220.0" height="370.0" rx="0" fill="url(#mist)" stroke="none" stroke-width="1"/>
+<line x1="1250.0" y1="216.0" x2="1250.0" y2="600.0" stroke="#2f2a24" stroke-width="1.6" stroke-dasharray="7 5" stroke-linecap="round"/>
+<line x1="150.0" y1="230.0" x2="150.0" y2="600.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="516.7" y1="230.0" x2="516.7" y2="600.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="883.3" y1="230.0" x2="883.3" y2="600.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.0" y1="444.2" x2="1470.0" y2="444.2" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="138.0" y="450.2" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >+0.5 米</text>
+<line x1="150.0" y1="346.8" x2="1470.0" y2="346.8" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="138.0" y="352.8" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >+1 米</text>
+<line x1="150.0" y1="249.5" x2="1470.0" y2="249.5" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="138.0" y="255.5" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >+1.5 米</text>
+<rect x="150.0" y="541.6" width="1320.0" height="58.4" rx="0" fill="url(#rock)" stroke="none" stroke-width="1"/>
+<line x1="150.0" y1="541.6" x2="1470.0" y2="541.6" stroke="#2f2a24" stroke-width="2.6" stroke-linecap="round"/>
+<text x="138.0" y="547.6" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >坎顶</text>
+<text x="164.0" y="575.6" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >旧出口的石坎。湖面高过它，水才流进镜水</text>
+<line x1="154.0" y1="288.4" x2="512.7" y2="288.4" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="162.0" y="274.4" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 +1.30 米</text>
+<line x1="520.7" y1="368.3" x2="879.3" y2="368.3" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="528.7" y="354.3" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 +0.89 米</text>
+<line x1="887.3" y1="374.1" x2="1246.0" y2="374.1" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="895.3" y="360.1" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 +0.86 米</text>
+<path d="M1074.0,397.5L1110.7,354.6L1147.3,342.9L1184.0,329.3L1220.7,344.9" fill="none" stroke="#1b7aa3" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="1074.0" cy="397.5" r="5" fill="#1b7aa3" stroke="#f1e8d6" stroke-width="2"/>
+<circle cx="1110.7" cy="354.6" r="5" fill="#1b7aa3" stroke="#f1e8d6" stroke-width="2"/>
+<circle cx="1147.3" cy="342.9" r="5" fill="#1b7aa3" stroke="#f1e8d6" stroke-width="2"/>
+<circle cx="1184.0" cy="329.3" r="5" fill="#1b7aa3" stroke="#f1e8d6" stroke-width="2"/>
+<circle cx="1220.7" cy="344.9" r="5" fill="#1b7aa3" stroke="#f1e8d6" stroke-width="2"/>
+<text x="1184.0" y="313.3" font-size="20" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−32　+1.09</text>
+<text x="1224.7" y="406.9" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−31　+1.01</text>
+<text x="1062.0" y="423.5" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−35　+0.74</text>
+<text x="1266.0" y="264.0" font-size="26" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >沙盘启动</text>
+<text x="1266.0" y="292.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−30 正月初一</text>
+<text x="1266.0" y="338.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >最后一道刻在头年三月，</text>
+<text x="1266.0" y="366.5" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >连涨之后头一回落，比</text>
+<text x="1266.0" y="395.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >上年低 8 厘米。今年</text>
+<text x="1266.0" y="423.5" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >的要到三月才刻。</text>
+<text x="1266.0" y="478.0" font-size="21" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >往后哪年水够不到坎</text>
+<text x="1266.0" y="509.5" font-size="21" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >顶，走到了才知道。</text>
+<line x1="1235.7" y1="344.9" x2="1235.7" y2="461.7" stroke="#7b7061" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1230.7" y1="344.9" x2="1240.7" y2="344.9" stroke="#7b7061" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1230.7" y1="461.7" x2="1240.7" y2="461.7" stroke="#7b7061" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1227.7" y="487.7" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一年里涨落约 0.6 米</text>
+<text x="110.0" y="690.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二　一年流出湖口多少水</text>
+<line x1="110.0" y1="700.0" x2="418.0" y2="700.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<rect x="1250.0" y="740.0" width="220.0" height="260.0" rx="0" fill="url(#mist)" stroke="none" stroke-width="1"/>
+<line x1="1250.0" y1="726.0" x2="1250.0" y2="1000.0" stroke="#2f2a24" stroke-width="1.6" stroke-dasharray="7 5" stroke-linecap="round"/>
+<line x1="150.0" y1="740.0" x2="150.0" y2="1000.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="516.7" y1="740.0" x2="516.7" y2="1000.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="883.3" y1="740.0" x2="883.3" y2="1000.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.0" y1="1000.0" x2="1470.0" y2="1000.0" stroke="#2f2a24" stroke-width="1.6" stroke-linecap="round"/>
+<text x="138.0" y="1006.0" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >0</text>
+<line x1="150.0" y1="891.7" x2="1470.0" y2="891.7" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="138.0" y="897.7" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >10</text>
+<line x1="150.0" y1="783.3" x2="1470.0" y2="783.3" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="138.0" y="789.3" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20</text>
+<text x="138.0" y="744.0" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >立方公里</text>
+<line x1="154.0" y1="779.0" x2="512.7" y2="779.0" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="162.0" y="765.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 20.4</text>
+<text x="162.0" y="1058.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >上津四季有水</text>
+<line x1="520.7" y1="889.5" x2="879.3" y2="889.5" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="528.7" y="875.5" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 10.2</text>
+<text x="528.7" y="1058.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年里有 5 年，上津不是四季有水</text>
+<line x1="887.3" y1="897.1" x2="1246.0" y2="897.1" stroke="#1b7aa3" stroke-width="9" opacity="0.3" stroke-linecap="round"/>
+<text x="895.3" y="883.1" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年平均 9.5</text>
+<text x="895.3" y="1058.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十年里有 4 年，上津不是四季有水</text>
+<path d="M1074.7,1000.0v-74.0q0,-4 4,-4h12.5q4,0 4,4v74.0z" fill="#1b7aa3"/>
+<text x="1085.0" y="914.0" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >7.2</text>
+<path d="M1111.4,1000.0v-119.5q0,-4 4,-4h12.5q4,0 4,4v119.5z" fill="#1b7aa3"/>
+<path d="M1148.1,1000.0v-139.0q0,-4 4,-4h12.5q4,0 4,4v139.0z" fill="#1b7aa3"/>
+<path d="M1184.7,1000.0v-156.3q0,-4 4,-4h12.5q4,0 4,4v156.3z" fill="#1b7aa3"/>
+<text x="1195.0" y="831.7" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >14.8</text>
+<path d="M1221.4,1000.0v-129.3q0,-4 4,-4h12.5q4,0 4,4v129.3z" fill="#1b7aa3"/>
+<text x="1231.7" y="858.8" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >12.3</text>
+<text x="150.0" y="628.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−60</text>
+<text x="150.0" y="1028.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−60</text>
+<text x="516.7" y="628.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−50</text>
+<text x="516.7" y="1028.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−50</text>
+<text x="883.3" y="628.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−40</text>
+<text x="883.3" y="1028.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−40</text>
+<text x="1250.0" y="628.0" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−30</text>
+<text x="1250.0" y="1028.0" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >T−30</text>
+<text x="138.0" y="1058.0" font-size="19" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >下游</text>
+<text x="150.0" y="1100.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >逐年读数只有近五年，更早的按十年平均。湖岸极缓，最高水位每低一米，水线退约 2 公里。斜纹处尚未发生。</text>
+<rect width="1600" height="1190" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">天镜湖水尺</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">古渡尺人每年三月刻一道。只画到沙盘启动那天已经刻下的</text>
+<text x="1550" y="1162" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">数据：天时.json 启动前三十年、启动前五年；族群.json 泽族育儿滩。单位：米、立方公里每年。　由 tools/sandbox/plates.py 生成</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1110" width="1600" height="1110">
+<title>三千年长轴</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1110" fill="#f1e8d6"/>
+<text x="110.0" y="180.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一　从找到山口算起</text>
+<line x1="110.0" y1="190.0" x2="362.0" y2="190.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<line x1="110.0" y1="330.0" x2="1490.0" y2="330.0" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="863.4" y="321.0" width="40.4" height="18.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.75"/>
+<line x1="138.2" y1="330.0" x2="138.2" y2="290.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="138.2" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="298.4" y1="330.0" x2="298.4" y2="290.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="298.4" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="701.9" y1="330.0" x2="701.9" y2="290.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="701.9" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="863.4" y1="330.0" x2="863.4" y2="260.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="863.4" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1024.8" y1="330.0" x2="1024.8" y2="290.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1024.8" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1145.8" y1="330.0" x2="1145.8" y2="260.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1145.8" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="142.2" y="284.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">找到山口</text>
+<text x="302.4" y="284.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">湖学最盛</text>
+<text x="705.9" y="284.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">湖岸退水渐成常态</text>
+<text x="867.4" y="254.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">澜朝崩解</text>
+<text x="1028.8" y="284.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">白芦川农牧互利</text>
+<text x="1149.8" y="254.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">《白芦之约》</text>
+<line x1="331.9" y1="330.0" x2="331.9" y2="378.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="331.9" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="540.5" y1="330.0" x2="540.5" y2="378.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="540.5" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="699.1" y1="330.0" x2="699.1" y2="408.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="699.1" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="868.6" y1="330.0" x2="868.6" y2="378.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="868.6" cy="330.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="335.9" y="396.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">剑道祖师（约）</text>
+<text x="544.5" y="396.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">星象与雨季的变化见于记录</text>
+<text x="703.1" y="426.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">议凿湖口：否决</text>
+<text x="872.6" y="396.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">议凿湖口：备料未行</text>
+<line x1="291.6" y1="330.0" x2="291.6" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="291.6" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−3000</text>
+<line x1="493.3" y1="330.0" x2="493.3" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="493.3" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−2500</text>
+<line x1="695.1" y1="330.0" x2="695.1" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="695.1" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−2000</text>
+<line x1="896.8" y1="330.0" x2="896.8" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="896.8" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−1500</text>
+<line x1="1098.6" y1="330.0" x2="1098.6" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1098.6" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−1000</text>
+<line x1="1300.4" y1="330.0" x2="1300.4" y2="339.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1300.4" y="360.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−500</text>
+<text x="1498.0" y="316.0" font-size="19" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >启动</text>
+<circle cx="1490.0" cy="330.0" r="5.5" fill="#9c3b2c" stroke="#f1e8d6" stroke-width="2"/>
+<path d="M1138.9,374v10H1490.0v-10" fill="none" stroke="#7b7061" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1314.5" y="412.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >下图放大这一段</text>
+<text x="110.0" y="500.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二　近九百年：约、墙与十一场仗</text>
+<line x1="110.0" y1="510.0" x2="530.0" y2="510.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<line x1="110.0" y1="680.0" x2="1490.0" y2="680.0" stroke="#2f2a24" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="295.6" y="671.0" width="79.3" height="18.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="1247.3" y="671.0" width="63.4" height="18.0" rx="0" fill="#1b7aa3" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="803.2" y="671.0" width="34.9" height="18.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.75"/>
+<rect x="612.8" y="671.0" width="190.3" height="18.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1" opacity="0.75"/>
+<text x="708.0" y="662.0" font-size="19" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >长期休战</text>
+<line x1="137.0" y1="680.0" x2="137.0" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="137.0" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="295.6" y1="680.0" x2="295.6" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="295.6" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="374.9" y1="680.0" x2="374.9" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="374.9" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="430.4" y1="680.0" x2="430.4" y2="616.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="430.4" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="612.8" y1="680.0" x2="612.8" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="612.8" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="803.2" y1="680.0" x2="803.2" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="803.2" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1120.4" y1="680.0" x2="1120.4" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1120.4" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1247.3" y1="680.0" x2="1247.3" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1247.3" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1310.8" y1="680.0" x2="1310.8" y2="616.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1310.8" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<line x1="1347.2" y1="680.0" x2="1347.2" y2="646.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1347.2" cy="680.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="141.0" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">《白芦之约》</text>
+<text x="299.6" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">十二村</text>
+<text x="378.9" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">长城开工</text>
+<text x="434.4" y="610.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">《城约》，守城赋由此起</text>
+<text x="616.8" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">萧家入行</text>
+<text x="807.2" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">昭朝统一蛮荒诸部，至 T−441</text>
+<text x="1124.4" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">晏朝立国</text>
+<text x="1251.3" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">三城共治</text>
+<text x="1314.8" y="610.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">三城清查</text>
+<text x="1351.2" y="640.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">末次议凿，湖支拒绝</text>
+<line x1="110.0" y1="680.0" x2="110.0" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="110.0" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−900</text>
+<line x1="268.6" y1="680.0" x2="268.6" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="268.6" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−800</text>
+<line x1="427.2" y1="680.0" x2="427.2" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="427.2" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−700</text>
+<line x1="585.9" y1="680.0" x2="585.9" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="585.9" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−600</text>
+<line x1="744.5" y1="680.0" x2="744.5" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="744.5" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−500</text>
+<line x1="903.1" y1="680.0" x2="903.1" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="903.1" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−400</text>
+<line x1="1061.7" y1="680.0" x2="1061.7" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1061.7" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−300</text>
+<line x1="1220.3" y1="680.0" x2="1220.3" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1220.3" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−200</text>
+<line x1="1379.0" y1="680.0" x2="1379.0" y2="689.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="1379.0" y="710.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">T−100</text>
+<text x="1498.0" y="666.0" font-size="19" fill="#9c3b2c" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >启动</text>
+<circle cx="1490.0" cy="680.0" r="5.5" fill="#9c3b2c" stroke="#f1e8d6" stroke-width="2"/>
+<rect x="378.8" y="724.0" width="8.0" height="25.2" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="418.5" y="724.0" width="8.0" height="37.8" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="467.7" y="724.0" width="8.0" height="12.6" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="494.6" y="724.0" width="8.0" height="46.2" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="816.6" y="724.0" width="8.0" height="100.8" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="834.1" y="724.0" width="8.0" height="75.6" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1030.8" y="724.0" width="8.0" height="8.4" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1313.1" y="724.0" width="8.0" height="54.6" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1381.3" y="724.0" width="8.0" height="63.0" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1436.8" y="724.0" width="8.0" height="92.4" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<rect x="1473.3" y="724.0" width="8.0" height="126.0" rx="3" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<line x1="104.0" y1="766.0" x2="1490.0" y2="766.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="98.0" y="772.0" font-size="17" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >10</text>
+<line x1="104.0" y1="808.0" x2="1490.0" y2="808.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="98.0" y="814.0" font-size="17" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20</text>
+<line x1="104.0" y1="850.0" x2="1490.0" y2="850.0" stroke="#cdbfa4" stroke-width="1" stroke-linecap="round"/>
+<text x="98.0" y="856.0" font-size="17" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30</text>
+<line x1="382.8" y1="854.0" x2="382.8" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="422.5" y1="854.0" x2="422.5" y2="894.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="471.7" y1="854.0" x2="471.7" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="498.6" y1="854.0" x2="498.6" y2="922.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="820.6" y1="854.0" x2="820.6" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="838.1" y1="854.0" x2="838.1" y2="894.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="1034.8" y1="854.0" x2="1034.8" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="1317.1" y1="854.0" x2="1317.1" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="1385.3" y1="854.0" x2="1385.3" y2="894.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="1440.8" y1="854.0" x2="1440.8" y2="866.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<line x1="1477.3" y1="854.0" x2="1477.3" y2="922.0" stroke="#7b7061" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<text x="382.8" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">初墙 6</text>
+<text x="422.5" y="912.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">轮防三败 9</text>
+<text x="471.7" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">雾夜 3</text>
+<text x="498.6" y="940.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">末次夺川 11</text>
+<text x="820.6" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">东谷破口 24</text>
+<text x="838.1" y="912.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">昭朝末战 18</text>
+<text x="1034.8" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">盐道之役 2</text>
+<text x="1317.1" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">报难 13</text>
+<text x="1385.3" y="912.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">旱年之战 15</text>
+<text x="1436.3" y="884.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">东谷之战 22</text>
+<text x="1436.3" y="940.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">两谷并攻 30</text>
+<text x="110.0" y="994.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >红条向下，长短是那一仗攻方的人数，名字后面的数单位是万人。轴上色带依次是白芦战争、长期休战、昭朝、三城共治。启动以后的事留给推演。</text>
+<rect width="1600" height="1110" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">三千年长轴</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">T 以萧凡出生为零，沙盘启动在 T−30。旧事都是约数，只画到启动那天</text>
+<text x="1550" y="1082" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">数据：往事.json 往事、战史、王朝；锚点.json 纪年；文明年表「历代战与和」；诸国诸部。单位：年、万人。　由 tools/sandbox/plates.py 生成</text>
+</svg>

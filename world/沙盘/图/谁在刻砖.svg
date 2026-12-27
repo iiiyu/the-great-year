@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 766" width="1600" height="766">
+<title>人最少的一拨，刻了一多半的砖</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="766" fill="#f1e8d6"/>
+<text x="60.0" y="246.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >剑仙</text>
+<text x="60.0" y="274.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1,200 位</text>
+<rect x="200.0" y="200.0" width="396.0" height="80.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<text x="214.0" y="234.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >常驻长城</text>
+<text x="214.0" y="262.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >360，30%</text>
+<rect x="599.0" y="200.0" width="285.2" height="80.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="613.0" y="234.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >后方专刻</text>
+<text x="613.0" y="262.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >260，22%</text>
+<rect x="887.2" y="200.0" width="639.8" height="80.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="901.2" y="234.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >其余各地</text>
+<text x="901.2" y="262.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >580，48%</text>
+<text x="60.0" y="366.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >砖</text>
+<text x="60.0" y="394.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1,085 块</text>
+<rect x="200.0" y="320.0" width="305.9" height="80.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1"/>
+<text x="214.0" y="354.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >常驻长城</text>
+<text x="214.0" y="382.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >252，23%</text>
+<rect x="508.9" y="320.0" width="698.2" height="80.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="522.9" y="354.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >后方专刻</text>
+<text x="522.9" y="382.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >572，53%</text>
+<rect x="1210.1" y="320.0" width="316.9" height="80.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="1224.1" y="354.0" font-size="22" fill="#f1e8d6" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >其余各地</text>
+<text x="1224.1" y="382.0" font-size="19" fill="#f1e8d6" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >261，24%</text>
+<text x="260.0" y="480.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >每人每年刻几块</text>
+<line x1="60.0" y1="494.0" x2="1540.0" y2="494.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="528.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >常驻长城</text>
+<line x1="60.0" y1="540.0" x2="1540.0" y2="540.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M260.0,512.0h355.4q4,0 4,4v10.0q0,4 -4,4h-355.4z" fill="#2f2a24"/>
+<text x="627.4" y="528.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >0.7</text>
+<text x="60.0" y="570.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >后方专刻</text>
+<line x1="60.0" y1="582.0" x2="1540.0" y2="582.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M260.0,554.0h1125.6q4,0 4,4v10.0q0,4 -4,4h-1125.6z" fill="#2f2a24"/>
+<text x="1397.6" y="570.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2.2</text>
+<text x="60.0" y="612.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >其余各地</text>
+<line x1="60.0" y1="624.0" x2="1540.0" y2="624.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M260.0,596.0h227.1q4,0 4,4v10.0q0,4 -4,4h-227.1z" fill="#2f2a24"/>
+<text x="499.1" y="612.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >0.45</text>
+<line x1="60.0" y1="648.0" x2="1540.0" y2="648.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="680.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >后方专刻的人不站墙，一年里从容地养、从容地刻。常驻长城的人要归城、要出战，一年刻不满一块。</text>
+<rect width="1600" height="766" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">人最少的一拨，刻了一多半的砖</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">平年。上面一条是人，下面一条是他们刻出来的砖</text>
+<text x="1550" y="738" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：锚点参数 第五节「平年与战时」　由 tools/sandbox/charts.py 生成</text>
+</svg>

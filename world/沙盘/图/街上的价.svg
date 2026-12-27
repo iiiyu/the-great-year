@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1159" width="1600" height="1159">
+<title>壮工一日二百文，买得起什么</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1159" fill="#f1e8d6"/>
+<text x="60.0" y="185.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一　一两以下</text>
+<line x1="60.0" y1="195.0" x2="228.0" y2="195.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="420.0" y="235.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >价，文</text>
+<text x="1120.0" y="235.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >合壮工多少工</text>
+<line x1="60.0" y1="249.0" x2="1540.0" y2="249.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="281.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >菜油一盏，点两个时辰</text>
+<line x1="60.0" y1="293.0" x2="1540.0" y2="293.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,265.0h1.0q1.0493666666666668,0 1.0493666666666668,1.0493666666666668v15.9q0,1.0493666666666668 -1.0493666666666668,1.0493666666666668h-1.0z" fill="#8d8272"/>
+<text x="430.1" y="281.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2</text>
+<text x="1120.0" y="281.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 100 份</text>
+<text x="60.0" y="321.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >塘水一担，送到门口</text>
+<line x1="60.0" y1="333.0" x2="1540.0" y2="333.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,305.0h2.6q2.6234166666666665,0 2.6234166666666665,2.6234166666666665v12.8q0,2.6234166666666665 -2.6234166666666665,2.6234166666666665h-2.6z" fill="#8d8272"/>
+<text x="433.2" y="321.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >5</text>
+<text x="1120.0" y="321.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 40 份</text>
+<text x="60.0" y="361.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一碗素面</text>
+<line x1="60.0" y1="373.0" x2="1540.0" y2="373.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,345.0h11.7q4,0 4,4v10.0q0,4 -4,4h-11.7z" fill="#8d8272"/>
+<text x="443.7" y="361.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15</text>
+<text x="1120.0" y="361.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 13 份</text>
+<text x="60.0" y="401.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一斤米</text>
+<line x1="60.0" y1="413.0" x2="1540.0" y2="413.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,385.0h13.5q4,0 4,4v10.0q0,4 -4,4h-13.5z" fill="#8d8272"/>
+<text x="445.5" y="401.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >16.7</text>
+<text x="1120.0" y="401.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 12 份</text>
+<text x="60.0" y="441.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >旱季溪水一担，挑上坡</text>
+<line x1="60.0" y1="453.0" x2="1540.0" y2="453.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,425.0h17.0q4,0 4,4v10.0q0,4 -4,4h-17.0z" fill="#8d8272"/>
+<text x="449.0" y="441.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >20</text>
+<text x="1120.0" y="441.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 10 份</text>
+<text x="60.0" y="481.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >寻常酒一壶</text>
+<line x1="60.0" y1="493.0" x2="1540.0" y2="493.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,465.0h38.0q4,0 4,4v10.0q0,4 -4,4h-38.0z" fill="#8d8272"/>
+<text x="470.0" y="481.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >40</text>
+<text x="1120.0" y="481.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 5 份</text>
+<text x="60.0" y="521.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >柴百斤，中城</text>
+<line x1="60.0" y1="533.0" x2="1540.0" y2="533.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,505.0h121.9q4,0 4,4v10.0q0,4 -4,4h-121.9z" fill="#8d8272"/>
+<text x="553.9" y="521.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >120</text>
+<text x="1120.0" y="521.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一日挣 1.7 份</text>
+<text x="60.0" y="561.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >青布一匹</text>
+<line x1="60.0" y1="573.0" x2="1540.0" y2="573.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,545.0h625.6q4,0 4,4v10.0q0,4 -4,4h-625.6z" fill="#8d8272"/>
+<text x="1057.6" y="561.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >600</text>
+<text x="1120.0" y="561.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3 日</text>
+<text x="60.0" y="629.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二　一两以上，换一把尺</text>
+<line x1="60.0" y1="639.0" x2="368.0" y2="639.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="420.0" y="679.0" font-size="20" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >合壮工几日</text>
+<text x="1120.0" y="679.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >价，两</text>
+<line x1="60.0" y1="693.0" x2="1540.0" y2="693.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="725.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >四境药一帖，十日</text>
+<line x1="60.0" y1="737.0" x2="1540.0" y2="737.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,709.0h1.1q1.1347966666666665,0 1.1347966666666665,1.1347966666666665v15.7q0,1.1347966666666665 -1.1347966666666665,1.1347966666666665h-1.1z" fill="#9c3b2c"/>
+<text x="430.3" y="725.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >16</text>
+<text x="1120.0" y="725.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >3.3</text>
+<text x="60.0" y="765.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >耕牛</text>
+<line x1="60.0" y1="777.0" x2="1540.0" y2="777.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,749.0h5.6q4,0 4,4v10.0q0,4 -4,4h-5.6z" fill="#9c3b2c"/>
+<text x="437.6" y="765.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >70</text>
+<text x="1120.0" y="765.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >14</text>
+<text x="60.0" y="805.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >良马</text>
+<line x1="60.0" y1="817.0" x2="1540.0" y2="817.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,789.0h26.9q4,0 4,4v10.0q0,4 -4,4h-26.9z" fill="#9c3b2c"/>
+<text x="458.9" y="805.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >225</text>
+<text x="1120.0" y="805.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >45</text>
+<text x="60.0" y="845.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >寻常好剑</text>
+<line x1="60.0" y1="857.0" x2="1540.0" y2="857.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,829.0h37.3q4,0 4,4v10.0q0,4 -4,4h-37.3z" fill="#9c3b2c"/>
+<text x="469.3" y="845.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >300</text>
+<text x="1120.0" y="845.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >60</text>
+<text x="60.0" y="885.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >守卒岁费</text>
+<line x1="60.0" y1="897.0" x2="1540.0" y2="897.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,869.0h44.1q4,0 4,4v10.0q0,4 -4,4h-44.1z" fill="#9c3b2c"/>
+<text x="476.1" y="885.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >350</text>
+<text x="1120.0" y="885.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >70</text>
+<text x="60.0" y="925.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >四境弟子一年药食</text>
+<line x1="60.0" y1="937.0" x2="1540.0" y2="937.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,909.0h78.5q4,0 4,4v10.0q0,4 -4,4h-78.5z" fill="#9c3b2c"/>
+<text x="510.5" y="925.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >600</text>
+<text x="1120.0" y="925.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >120</text>
+<text x="60.0" y="965.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >守卒阵亡抚恤</text>
+<line x1="60.0" y1="977.0" x2="1540.0" y2="977.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,949.0h78.5q4,0 4,4v10.0q0,4 -4,4h-78.5z" fill="#9c3b2c"/>
+<text x="510.5" y="965.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >600</text>
+<text x="1120.0" y="965.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >120</text>
+<text x="60.0" y="1005.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >四十吨河船</text>
+<line x1="60.0" y1="1017.0" x2="1540.0" y2="1017.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M420.0,989.0h615.0q4,0 4,4v10.0q0,4 -4,4h-615.0z" fill="#9c3b2c"/>
+<text x="1047.0" y="1005.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >4,500</text>
+<text x="1120.0" y="1005.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >900</text>
+<line x1="60.0" y1="1041.0" x2="1540.0" y2="1041.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="1073.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一两合一千文。石匠一日三百文。壮工的工按一日 200 文算，不吃不喝。一头耕牛要攒 70 日，四境弟子一年的药食抵壮工 600 日。</text>
+<rect width="1600" height="1159" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">壮工一日二百文，买得起什么</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">沙盘启动时的市价</text>
+<text x="1550" y="1131" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：营造钱粮 第五节「街上的价」　由 tools/sandbox/charts.py 生成</text>
+</svg>

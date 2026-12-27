@@ -1,0 +1,21 @@
+export type Image = { src: string; srcset?: string; width: number; height: number; alt: string };
+export type DocMeta = { slug: string; section: string; title: string; lead: string; words: number; updated: string | null; backstage: boolean; spoils: string };
+export type Near = { slug: string; title: string } | null;
+export type Doc = DocMeta & { html: string; toc: { id: string; text: string; level: number }[]; prev: Near; next: Near };
+export type Painting = { title: string; place: string; text: string; scene: string; image: Image; refs: { to: string; title: string }[] };
+export type Gallery = { slug: string; title: string; kind: string; intro: string; spoils: string; items: Painting[] };
+export type Figure = { n: number; title: string; group: string; backstage: boolean; image: Image; to: string };
+export type Person = { sex: "女" | "男"; height: number; note: string; views: { id: string; title: string; image: Image }[] };
+export type People = { slug: string; name: string; home: string; line: string; doc: string; folk: string; people: Person[] };
+export type Volume = { n: number; name: string; from: number; to: number };
+export type Chapter = { n: number; title: string; volume: Volume; words: number; html: string };
+export type Novel = { slug: string; title: string; intro: string; total: number; words: number; volumes: Volume[]; chapters: { n: number; title: string; volume: number; words: number }[] };
+export type Sidestory = { id: string; title: string; author: string; kind: string; intro: string; url: string; repo: string; era: string; place: string; spoiler: string; ai: string; updated: string | null; lost: boolean };
+export type Place = { id: string; name: string; kind: string; land: string; people: number; alias: string; text: string; x: number; y: number };
+export type Site = {
+  official: boolean; map: { image: Image; places: Place[] };
+  sidestories: { repo: string; items: Sidestory[] };
+  novels: Novel[];
+  scope: string; built: string; sections: { id: string; title: string; note: string }[]; docs: DocMeta[];
+  galleries: Gallery[]; figures: Figure[]; peoples: People[]; scale: Image; recent: DocMeta[];
+};

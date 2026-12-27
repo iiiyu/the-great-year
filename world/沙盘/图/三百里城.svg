@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 890" width="1600" height="890">
+<title>三百里城，兵和砖都压在三处谷里</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="890" fill="#f1e8d6"/>
+<text x="60.0" y="188.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >由西到东，宽窄就是长短</text>
+<rect x="60.0" y="259.0" width="145.0" height="26.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="133.0" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >挂云脊</text>
+<text x="133.0" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >30 里</text>
+<rect x="208.0" y="215.0" width="135.1" height="70.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="276.1" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >冷泉谷</text>
+<text x="276.1" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >28 里</text>
+<rect x="346.1" y="259.0" width="352.2" height="26.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="522.7" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >长脊</text>
+<text x="522.7" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >72 里</text>
+<rect x="701.3" y="215.0" width="174.6" height="70.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="789.1" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >牛铃谷</text>
+<text x="789.1" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >36 里</text>
+<rect x="878.9" y="259.0" width="342.3" height="26.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="1050.6" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >晾旗脊</text>
+<text x="1050.6" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >70 里</text>
+<rect x="1224.3" y="215.0" width="125.3" height="70.0" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="1287.4" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >迎潮谷</text>
+<text x="1287.4" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >26 里</text>
+<rect x="1352.5" y="259.0" width="184.5" height="26.0" rx="0" fill="#8d8272" stroke="none" stroke-width="1"/>
+<text x="1445.3" y="315.0" font-size="21" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >望港脊</text>
+<text x="1445.3" y="341.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >38 里</text>
+<text x="250.0" y="400.0" font-size="20" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >守军，人</text>
+<text x="580.0" y="400.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >每里几人</text>
+<text x="850.0" y="400.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >剑仙</text>
+<text x="1060.0" y="400.0" font-size="20" fill="#1b7aa3" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >存砖，块</text>
+<text x="1320.0" y="400.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >悬石井，能用／全数</text>
+<line x1="60.0" y1="414.0" x2="1540.0" y2="414.0" stroke="#2f2a24" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="448.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >挂云脊，轻</text>
+<line x1="60.0" y1="460.0" x2="1540.0" y2="460.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,432.0h11.5q4,0 4,4v10.0q0,4 -4,4h-11.5z" fill="#9c3b2c"/>
+<text x="273.5" y="448.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >1,500</text>
+<path d="M580.0,432.0h10.1q4,0 4,4v10.0q0,4 -4,4h-10.1z" fill="#8d8272"/>
+<text x="602.1" y="448.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >50</text>
+<path d="M850.0,432.0h3.7q3.7138983050847454,0 3.7138983050847454,3.7138983050847454v10.6q0,3.7138983050847454 -3.7138983050847454,3.7138983050847454h-3.7z" fill="#2f2a24"/>
+<text x="865.4" y="448.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >6</text>
+<path d="M1060.0,432.0h1.6q1.634,0 1.634,1.634v14.7q0,1.634 -1.634,1.634h-1.6z" fill="#1b7aa3"/>
+<text x="1071.3" y="448.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15</text>
+<text x="1320.0" y="448.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >无</text>
+<text x="60.0" y="490.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >冷泉谷，重</text>
+<line x1="60.0" y1="502.0" x2="1540.0" y2="502.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,474.0h182.5q4,0 4,4v10.0q0,4 -4,4h-182.5z" fill="#9c3b2c"/>
+<text x="444.5" y="490.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >18,000</text>
+<path d="M580.0,474.0h177.3q4,0 4,4v10.0q0,4 -4,4h-177.3z" fill="#8d8272"/>
+<text x="769.3" y="490.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >643</text>
+<path d="M850.0,474.0h100.0q4,0 4,4v10.0q0,4 -4,4h-100.0z" fill="#2f2a24"/>
+<text x="962.0" y="490.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >84</text>
+<path d="M1060.0,474.0h104.9q4,0 4,4v10.0q0,4 -4,4h-104.9z" fill="#1b7aa3"/>
+<text x="1176.9" y="490.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >500</text>
+<text x="1320.0" y="490.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >29 ／ 44</text>
+<text x="60.0" y="532.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >长脊，轻</text>
+<line x1="60.0" y1="544.0" x2="1540.0" y2="544.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,516.0h37.5q4,0 4,4v10.0q0,4 -4,4h-37.5z" fill="#9c3b2c"/>
+<text x="299.5" y="532.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >4,000</text>
+<path d="M580.0,516.0h11.7q4,0 4,4v10.0q0,4 -4,4h-11.7z" fill="#8d8272"/>
+<text x="603.7" y="532.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >56</text>
+<path d="M850.0,516.0h10.9q4,0 4,4v10.0q0,4 -4,4h-10.9z" fill="#2f2a24"/>
+<text x="872.9" y="532.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >12</text>
+<path d="M1060.0,516.0h3.8q3.8126666666666664,0 3.8126666666666664,3.8126666666666664v10.4q0,3.8126666666666664 -3.8126666666666664,3.8126666666666664h-3.8z" fill="#1b7aa3"/>
+<text x="1075.6" y="532.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >35</text>
+<text x="1320.0" y="532.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >无</text>
+<text x="60.0" y="574.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >牛铃谷，重</text>
+<line x1="60.0" y1="586.0" x2="1540.0" y2="586.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,558.0h234.3q4,0 4,4v10.0q0,4 -4,4h-234.3z" fill="#9c3b2c"/>
+<text x="496.3" y="574.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >23,000</text>
+<path d="M580.0,558.0h176.2q4,0 4,4v10.0q0,4 -4,4h-176.2z" fill="#8d8272"/>
+<text x="768.2" y="574.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >639</text>
+<path d="M850.0,558.0h142.1q4,0 4,4v10.0q0,4 -4,4h-142.1z" fill="#2f2a24"/>
+<text x="1004.1" y="574.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >118</text>
+<path d="M1060.0,558.0h192.1q4,0 4,4v10.0q0,4 -4,4h-192.1z" fill="#1b7aa3"/>
+<text x="1264.1" y="574.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >900</text>
+<text x="1320.0" y="574.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >66 ／ 72</text>
+<text x="60.0" y="616.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >晾旗脊，轻</text>
+<line x1="60.0" y1="628.0" x2="1540.0" y2="628.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,600.0h37.5q4,0 4,4v10.0q0,4 -4,4h-37.5z" fill="#9c3b2c"/>
+<text x="299.5" y="616.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >4,000</text>
+<path d="M580.0,600.0h12.1q4,0 4,4v10.0q0,4 -4,4h-12.1z" fill="#8d8272"/>
+<text x="604.1" y="616.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >57</text>
+<path d="M850.0,600.0h10.9q4,0 4,4v10.0q0,4 -4,4h-10.9z" fill="#2f2a24"/>
+<text x="872.9" y="616.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >12</text>
+<path d="M1060.0,600.0h3.8q3.8126666666666664,0 3.8126666666666664,3.8126666666666664v10.4q0,3.8126666666666664 -3.8126666666666664,3.8126666666666664h-3.8z" fill="#1b7aa3"/>
+<text x="1075.6" y="616.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >35</text>
+<text x="1320.0" y="616.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >无</text>
+<text x="60.0" y="658.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >迎潮谷，重</text>
+<line x1="60.0" y1="670.0" x2="1540.0" y2="670.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,642.0h192.9q4,0 4,4v10.0q0,4 -4,4h-192.9z" fill="#9c3b2c"/>
+<text x="454.9" y="658.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >19,000</text>
+<path d="M580.0,642.0h202.1q4,0 4,4v10.0q0,4 -4,4h-202.1z" fill="#8d8272"/>
+<text x="794.1" y="658.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >731</text>
+<path d="M850.0,642.0h109.9q4,0 4,4v10.0q0,4 -4,4h-109.9z" fill="#2f2a24"/>
+<text x="971.9" y="658.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >92</text>
+<path d="M1060.0,642.0h148.5q4,0 4,4v10.0q0,4 -4,4h-148.5z" fill="#1b7aa3"/>
+<text x="1220.5" y="658.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >700</text>
+<text x="1320.0" y="658.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >44 ／ 52</text>
+<text x="60.0" y="700.0" font-size="22" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >望港脊，轻</text>
+<line x1="60.0" y1="712.0" x2="1540.0" y2="712.0" stroke="#cdbfa4" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M250.0,684.0h21.9q4,0 4,4v10.0q0,4 -4,4h-21.9z" fill="#9c3b2c"/>
+<text x="283.9" y="700.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >2,500</text>
+<path d="M580.0,684.0h14.6q4,0 4,4v10.0q0,4 -4,4h-14.6z" fill="#8d8272"/>
+<text x="606.6" y="700.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >66</text>
+<path d="M850.0,684.0h3.7q3.7138983050847454,0 3.7138983050847454,3.7138983050847454v10.6q0,3.7138983050847454 -3.7138983050847454,3.7138983050847454h-3.7z" fill="#2f2a24"/>
+<text x="865.4" y="700.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >6</text>
+<path d="M1060.0,684.0h1.6q1.634,0 1.634,1.634v14.7q0,1.634 -1.634,1.634h-1.6z" fill="#1b7aa3"/>
+<text x="1071.3" y="700.0" font-size="19" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >15</text>
+<text x="1320.0" y="700.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >无</text>
+<line x1="60.0" y1="736.0" x2="1540.0" y2="736.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="768.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三处谷段合 90 里，占全长 30%，站着段上守军的 83%。</text>
+<text x="60.0" y="804.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >冷泉谷的井坏得最多，存砖却是三谷里最少的，上次大修也最早。后营八千人、机动剑仙三十位、北仓八百块砖不在图里。</text>
+<rect width="1600" height="890" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">三百里城，兵和砖都压在三处谷里</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">沙盘启动时各段的守军、剑仙、存砖与悬石井</text>
+<text x="1550" y="862" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：营造钱粮 第一节　由 tools/sandbox/charts.py 生成</text>
+</svg>

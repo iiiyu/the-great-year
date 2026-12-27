@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1250" width="1600" height="1250">
+<title>山口南北剖面</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="1250" fill="#f1e8d6"/>
+<path d="M110.0,476.6L155.5,474.8L513.4,428.8L730.5,392.0L731.8,315.6L739.3,322.1L807.6,473.0L1447.5,513.4L1490.0,514.4L1490.0,556.0L110.0,556.0Z" fill="url(#rock)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110.0,476.6L155.5,474.8L513.4,428.8L730.5,392.0L731.8,315.6L739.3,322.1L807.6,473.0L1447.5,513.4L1490.0,514.4" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="110.0" y1="530.0" x2="1490.0" y2="530.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="114.0" y="522.0" font-size="18" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">海面</text>
+<rect x="729.8" y="300.3" width="5.0" height="15.3" rx="0" fill="#9c3b2c" stroke="none" stroke-width="1"/>
+<text x="110.0" y="180.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一　一百九十公里长坡，尽头一道坎</text>
+<line x1="110.0" y1="190.0" x2="558.0" y2="190.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1490.0" y="180.0" font-size="20" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >纵向夸大约 300 倍</text>
+<line x1="155.5" y1="474.8" x2="155.5" y2="404.8" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="155.5" cy="474.8" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="161.5" y="406.8" font-size="23" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">谷口城</text>
+<text x="161.5" y="431.8" font-size="18" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙南 190 公里，海拔 60 米</text>
+<line x1="513.4" y1="428.8" x2="513.4" y2="348.8" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="513.4" cy="428.8" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="507.4" y="350.8" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">半坡旧驿，有井</text>
+<text x="507.4" y="375.8" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙南 72 公里，海拔 110 米</text>
+<line x1="730.5" y1="392.0" x2="610.5" y2="452.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="730.5" cy="392.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="604.5" y="454.0" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">坎脚旧市</text>
+<text x="604.5" y="479.0" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙下，海拔 150 米</text>
+<line x1="731.8" y1="300.3" x2="581.8" y2="260.3" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="731.8" cy="300.3" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="575.8" y="262.3" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">坎顶与重墙</text>
+<text x="575.8" y="287.3" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙基海拔 233 米</text>
+<line x1="739.3" y1="322.1" x2="799.3" y2="252.1" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="739.3" cy="322.1" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="805.3" y="254.1" font-size="23" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">中城、东城、西城</text>
+<text x="805.3" y="279.1" font-size="18" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙北缓坡上，海拔 224 至 228 米</text>
+<line x1="807.6" y1="473.0" x2="877.6" y2="439.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="807.6" cy="473.0" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="883.6" y="441.0" font-size="23" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">中埠</text>
+<text x="883.6" y="466.0" font-size="18" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙北 25 公里，海拔 62 米</text>
+<line x1="1447.5" y1="513.4" x2="1447.5" y2="443.4" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<circle cx="1447.5" cy="513.4" r="4.5" fill="#2f2a24" stroke="#f1e8d6" stroke-width="2"/>
+<text x="1441.5" y="445.4" font-size="23" fill="#2f2a24" text-anchor="end" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">两河口</text>
+<text x="1441.5" y="470.4" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif"  stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">墙北 236 公里，海拔 18 米</text>
+<text x="352.6" y="508.0" font-size="24" fill="#7b7061" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" letter-spacing="6" stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">山口南坡　蛮荒北境</text>
+<text x="1147.3" y="446.0" font-size="26" fill="#7b7061" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" letter-spacing="14" stroke="#f1e8d6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">白芦川</text>
+<line x1="125.2" y1="556.0" x2="125.2" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="125.2" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >南 200</text>
+<line x1="276.8" y1="556.0" x2="276.8" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="276.8" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >南 150</text>
+<line x1="428.5" y1="556.0" x2="428.5" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="428.5" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >南 100</text>
+<line x1="580.1" y1="556.0" x2="580.1" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="580.1" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >南 50</text>
+<line x1="731.8" y1="556.0" x2="731.8" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="731.8" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >墙</text>
+<line x1="883.4" y1="556.0" x2="883.4" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="883.4" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北 50</text>
+<line x1="1035.1" y1="556.0" x2="1035.1" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1035.1" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北 100</text>
+<line x1="1186.7" y1="556.0" x2="1186.7" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1186.7" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北 150</text>
+<line x1="1338.4" y1="556.0" x2="1338.4" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1338.4" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北 200</text>
+<line x1="1490.0" y1="556.0" x2="1490.0" y2="564.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1490.0" y="586.0" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >北 250</text>
+<text x="1490.0" y="612.0" font-size="18" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >公里</text>
+<text x="110.0" y="612.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >牛群日行 15 公里，从谷口城走到坎下约 13 日。坡缓得看不出，直到墙下</text>
+<text x="110.0" y="680.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >二　坎与墙合高 30 丈，100 米，照实比例</text>
+<line x1="110.0" y1="690.0" x2="637.0" y2="690.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<path d="M624.0,1165.0L640.0,785.8L1490.0,791.8L1490.0,1187.0L110.0,1187.0L110.0,1167.0Z" fill="url(#rock)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110.0,1167.0L624.0,1165.0L640.0,785.8L646.0,785.8" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M646.0,785.8L649.0,710.0L676.3,710.0L691.5,785.8Z" fill="#d8cbb0" stroke="#2f2a24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M691.5,786.1L1490.0,791.8" fill="none" stroke="#2f2a24" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M624.0,1165.0L640.0,785.8L646.0,785.8L649.0,710.0" fill="none" stroke="#9c3b2c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="580.0" y1="785.8" x2="580.0" y2="1165.0" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="574.0" y1="785.8" x2="586.0" y2="785.8" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="574.0" y1="1165.0" x2="586.0" y2="1165.0" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<text x="568.0" y="982.4" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >高坎 25 丈，约 83 米</text>
+<line x1="580.0" y1="710.0" x2="580.0" y2="785.8" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="574.0" y1="710.0" x2="586.0" y2="710.0" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="574.0" y1="785.8" x2="586.0" y2="785.8" stroke="#2f2a24" stroke-width="1.2" stroke-linecap="round"/>
+<text x="568.0" y="754.9" font-size="20" fill="#2f2a24" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >重墙 5 丈，约 17 米</text>
+<text x="707.5" y="716.0" font-size="20" fill="#2f2a24" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >墙顶厚 6 米，底厚 10 米</text>
+<text x="707.5" y="744.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >南面与归城砖道是剑砖，墙心土石，北面毛石</text>
+<line x1="634.0" y1="935.8" x2="740.0" y2="935.8" stroke="#9c3b2c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="748.0" y="931.8" font-size="24" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >归城砖道</text>
+<text x="748.0" y="961.8" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >从城头到坎脚嵌一道 3 米宽的剑砖，每隔 200 米一道，三谷</text>
+<text x="748.0" y="990.3" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >共 225 道。剑修从城头跃下，贴着它减速，也贴着它回来。</text>
+<text x="748.0" y="1075.8" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >墙无门。高坎是天然岩壁，旧日上坎的盘道筑城时凿断。</text>
+<rect x="1170.0" y="774.7" width="7.3" height="15.2" rx="0" fill="#d8cbb0" stroke="#2f2a24" stroke-width="1.5"/>
+<line x1="1174.0" y1="766.7" x2="1210.0" y2="725.8" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="1216.0" y="725.8" font-size="21" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >轻墙 1 丈</text>
+<text x="1216.0" y="751.8" font-size="18" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >约 3.3 米，墙下是更深的崖</text>
+<text x="1490.0" y="829.8" font-size="19" fill="#7b7061" text-anchor="end" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >往北是缓坡，中、东、西三座城在坡上 →</text>
+<path d="M469.7,1159.1L469.0,1159.5L469.2,1162.0L469.3,1166.0L469.8,1166.0L470.0,1162.3L470.2,1166.0L470.7,1166.0L470.8,1162.0L471.0,1159.5L470.3,1159.1Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M469.0,1159.5L468.6,1159.6L468.5,1162.3L468.8,1162.3Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M471.0,1159.5L471.4,1159.6L471.5,1162.3L471.2,1162.3Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="470.0" cy="1158.6" rx="0.5" ry="0.6" fill="#2f2a24"/>
+<rect x="480.0" y="1159.6" width="8.4" height="3.5" rx="1.3" fill="#7b7061"/>
+<rect x="480.6" y="1162.5" width="0.6" height="3.5" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="482.1" y="1162.5" width="0.6" height="3.5" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="486.1" y="1162.5" width="0.6" height="3.5" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="487.5" y="1162.5" width="0.6" height="3.5" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<ellipse cx="489.4" cy="1161.0" rx="1.3" ry="1.1" fill="#7b7061"/>
+<path d="M489.2,1160.1q0.1,-1.3 0.9,-1.4" fill="none" stroke="#7b7061" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M480.0,1160.3q-0.6,1.3 -0.3,2.9" fill="none" stroke="#7b7061" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="250" cy="962" r="116" fill="#f1e8d6" stroke="#2f2a24" stroke-width="1.6"/>
+<line x1="333.5" y1="1043.2" x2="466.0" y2="1155.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<line x1="158.0" y1="1032.0" x2="342.0" y2="1032.0" stroke="#2f2a24" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M177.3,965.0L170.4,968.9L172.3,993.5L173.5,1032.0L178.5,1032.0L180.0,996.6L181.5,1032.0L186.5,1032.0L187.7,993.5L189.6,968.9L182.7,965.0Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170.4,968.9L166.9,970.4L165.4,995.8L168.4,995.8Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M189.6,968.9L193.1,970.4L194.6,995.8L191.6,995.8Z" fill="#2f2a24" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="180.0" cy="960.4" rx="4.5" ry="5.4" fill="#2f2a24"/>
+<rect x="204.0" y="970.4" width="81.0" height="33.9" rx="12.3" fill="#7b7061"/>
+<rect x="210.1" y="998.1" width="6.1" height="33.9" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="224.2" y="998.1" width="6.1" height="33.9" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="262.7" y="998.1" width="6.1" height="33.9" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<rect x="276.9" y="998.1" width="6.1" height="33.9" rx="0" fill="#7b7061" stroke="none" stroke-width="1"/>
+<ellipse cx="295.1" cy="984.0" rx="12.1" ry="10.5" fill="#7b7061"/>
+<path d="M293.1,974.7q1.0,-12.3 9.1,-13.6" fill="none" stroke="#7b7061" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M204.0,976.6q-6.1,12.3 -3.0,27.7" fill="none" stroke="#7b7061" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="310.0" y="988.0" width="35.2" height="44.0" rx="0" fill="#d8cbb0" stroke="#9c3b2c" stroke-width="2"/>
+<text x="180.0" y="943.0" font-size="18" fill="#2f2a24" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >人</text>
+<text x="252.0" y="948.4" font-size="18" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >牛</text>
+<text x="327.6" y="978.0" font-size="18" fill="#9c3b2c" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >砖</text>
+<text x="250.0" y="1060.0" font-size="17" fill="#7b7061" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >放大十倍</text>
+<text x="110.0" y="745.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >坎脚站一个人、一头牛，旁边</text>
+<text x="110.0" y="773.5" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >立一块砖。人高约 1.8 米。砖</text>
+<text x="110.0" y="802.0" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >长 2 米、高 1 米、厚 0.8 米，</text>
+<text x="110.0" y="830.5" font-size="19" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >重 4 吨，图里是侧面。</text>
+<rect width="1600" height="1250" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">山口南北剖面</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">从谷口城到两河口切一刀。上图纵向夸大，下图照实比例</text>
+<text x="1550" y="1222" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">数据：锚点.json 长城、行程；营造.json 城段；族群.json；山川水文「山口的坡」。牛的身量是示意。　由 tools/sandbox/plates.py 生成</text>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 862" width="1600" height="862">
+<title>渡口话一页通</title>
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="4" seed="8"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .22 -.06"/></filter><pattern id="rock" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="9" stroke="#7b7061" stroke-width="1.1" opacity=".55"/></pattern><pattern id="mist" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="14" stroke="#7b7061" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1600" height="862" fill="#f1e8d6"/>
+<text x="60.0" y="176.0" font-size="26" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >十五个字音</text>
+<rect x="60.0" y="196.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="103.0" y="255.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >啊</text>
+<rect x="152.0" y="196.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="195.0" y="255.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >依</text>
+<rect x="244.0" y="196.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="287.0" y="255.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呜</text>
+<rect x="60.0" y="288.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="103.0" y="347.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嗒</text>
+<rect x="152.0" y="288.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="195.0" y="347.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘀</text>
+<rect x="244.0" y="288.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="287.0" y="347.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘟</text>
+<rect x="60.0" y="380.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="103.0" y="439.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘎</text>
+<rect x="152.0" y="380.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="195.0" y="439.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >叽</text>
+<rect x="244.0" y="380.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="287.0" y="439.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >咕</text>
+<rect x="60.0" y="472.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="103.0" y="531.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >拉</text>
+<rect x="152.0" y="472.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="195.0" y="531.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >哩</text>
+<rect x="244.0" y="472.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="287.0" y="531.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >噜</text>
+<rect x="60.0" y="564.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="103.0" y="623.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >哈</text>
+<rect x="152.0" y="564.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="195.0" y="623.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘻</text>
+<rect x="244.0" y="564.0" width="86.0" height="86.0" rx="0" fill="none" stroke="#7b7061" stroke-width="1.2"/>
+<text x="287.0" y="623.0" font-size="46" fill="#2f2a24" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呼</text>
+<text x="400.0" y="176.0" font-size="26" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >一到十</text>
+<rect x="400.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="453.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >依</text>
+<text x="453.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一</text>
+<rect x="514.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="567.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >拉</text>
+<text x="567.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >二</text>
+<rect x="628.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="681.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >哈</text>
+<text x="681.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >三</text>
+<rect x="742.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="795.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘻</text>
+<text x="795.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >四</text>
+<rect x="856.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="909.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呜</text>
+<text x="909.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >五</text>
+<rect x="970.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="1023.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >噜</text>
+<text x="1023.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >六</text>
+<rect x="1084.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="1137.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘀</text>
+<text x="1137.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >七</text>
+<rect x="1198.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="1251.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嗒</text>
+<text x="1251.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >八</text>
+<rect x="1312.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="1365.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >咕</text>
+<text x="1365.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >九</text>
+<rect x="1426.0" y="196.0" width="106.0" height="118.0" rx="0" fill="#2f2a24" stroke="none" stroke-width="1" opacity="0.9"/>
+<text x="1479.0" y="256.0" font-size="46" fill="#f1e8d6" text-anchor="middle" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘎</text>
+<text x="1479.0" y="296.0" font-size="20" fill="#f1e8d6" text-anchor="middle" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >十</text>
+<text x="400.0" y="366.0" font-size="26" fill="#9c3b2c" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >先会这十八个词</text>
+<text x="400.0" y="412.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >啊</text>
+<text x="482.0" y="412.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >听见了</text>
+<text x="780.0" y="412.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呣</text>
+<text x="862.0" y="412.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >乳</text>
+<text x="1160.0" y="412.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >噜噜</text>
+<text x="1242.0" y="412.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >水</text>
+<text x="400.0" y="456.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >依啊</text>
+<text x="482.0" y="456.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >我，我们</text>
+<text x="780.0" y="456.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嗒依</text>
+<text x="862.0" y="456.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >你，你们</text>
+<text x="1160.0" y="456.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呜嗒</text>
+<text x="1242.0" y="456.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >有，在</text>
+<text x="400.0" y="500.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >咕嗒</text>
+<text x="482.0" y="500.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >没有，不</text>
+<text x="780.0" y="500.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嗒拉</text>
+<text x="862.0" y="500.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >给，要，借，还</text>
+<text x="1160.0" y="500.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >啊拉</text>
+<text x="1242.0" y="500.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >大，多，贵</text>
+<text x="400.0" y="544.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘎哩</text>
+<text x="482.0" y="544.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >放行，打开，肯谈</text>
+<text x="780.0" y="544.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘟咕</text>
+<text x="862.0" y="544.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >牛</text>
+<text x="1160.0" y="544.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >咕噜</text>
+<text x="1242.0" y="544.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >一身，二十头</text>
+<text x="400.0" y="588.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >哈哩</text>
+<text x="482.0" y="588.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >米，粮，饭</text>
+<text x="780.0" y="588.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >依嘀</text>
+<text x="862.0" y="588.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >银</text>
+<text x="1160.0" y="588.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嗒嗒</text>
+<text x="1242.0" y="588.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >走，路，一趟</text>
+<text x="400.0" y="632.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >哈呜</text>
+<text x="482.0" y="632.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >停，等</text>
+<text x="780.0" y="632.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >嘟嘟</text>
+<text x="862.0" y="632.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >有险，快躲</text>
+<text x="1160.0" y="632.0" font-size="28" fill="#2f2a24" text-anchor="start" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif" >呼依</text>
+<text x="1242.0" y="632.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >疼，病，伤</text>
+<line x1="60.0" y1="708.0" x2="1540.0" y2="708.0" stroke="#7b7061" stroke-width="1" stroke-linecap="round"/>
+<text x="60.0" y="740.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >没有唇音，没有齿音，没有声调，拖长也算同一个音，所以六张嘴大致都说得来。第三个韵不必撮嘴。例外是一个「呣」，乳，鳞族说成「唔」。</text>
+<text x="60.0" y="776.0" font-size="20" fill="#7b7061" text-anchor="start" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif" >嘴上的数靠不住，四会听成一，隔远了六会听成二。光说不算数，要伸手比，要打绳结。成交说「呣 哈哩」，乳和米。</text>
+<rect width="1600" height="862" filter="url(#paper)" opacity=".55" style="mix-blend-mode:multiply" pointer-events="none"/>
+<text x="50" y="82" font-size="50" letter-spacing="10" fill="#2f2a24" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">渡口话一页通</text>
+<text x="52" y="120" font-size="21" fill="#7b7061" font-family="'Kaiti SC',STKaiti,KaiTi,'Songti SC',serif">六族买卖赶路用的通商话</text>
+<text x="1550" y="834" text-anchor="end" font-size="17" fill="#7b7061" font-family="'Songti SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif">出处：语言与交流 第三节　由 tools/sandbox/charts.py 生成</text>
+</svg>
