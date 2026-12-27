@@ -129,7 +129,7 @@ export const map = { image: "world/沙盘/图/舆图.svg", spots: "world/沙盘/
 
 // 旁传登记卡，一部作品一张。下划线开头的是样例，不收。
 // repo 填公开主仓库的网址以后，页面才显示登记入口。lost 写打不开的那几张卡的文件名，不带 .json。
-export const sidestories = { dir: existsSync(new URL("../sidestories", import.meta.url)) ? "sidestories" : "开源/骨架/sidestories", repo: "", lost: [] };
+export const sidestories = { dir: existsSync(new URL("../sidestories", import.meta.url)) ? "sidestories" : "开源/骨架/sidestories", repo: "https://github.com/iiiyu/the-great-year", lost: [] };
 
 // 其他文档里会被链到的入口，改指站内页面。
 export const aliases = {

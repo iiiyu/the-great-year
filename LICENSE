@@ -1,5 +1,7 @@
 这个仓库分部分授权，没有一份授权管得了全部。细则见 LICENSING.md。
+代码的 MIT 已生效。内容部分的 CC 授权尚在定稿，定稿前的准许范围见 LICENSING.md。
 This repository is licensed in parts. See LICENSING.md.
+MIT applies to the code now. The CC terms for content are still a draft; see LICENSING.md for what is allowed meanwhile.
 
   kit/ tools/ site/ .github/                     MIT               LICENSES/MIT.txt
   world/ stories/ works/art/ works/film/ 等      CC BY-NC-SA 4.0   LICENSES/CC-BY-NC-SA-4.0.txt

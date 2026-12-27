@@ -20,9 +20,9 @@
 **1. 领走世界。** 在 GitHub 上点 Fork，再取到本机：
 
 ```sh
-git clone --filter=blob:none https://github.com/<你的用户名>/<仓库名>.git
-cd <仓库名>
-git remote add upstream https://github.com/<主仓库>.git
+git clone --filter=blob:none https://github.com/<你的用户名>/the-great-year.git
+cd the-great-year
+git remote add upstream https://github.com/iiiyu/the-great-year.git
 git switch -c my-story
 ```
 
