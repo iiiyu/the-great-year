@@ -1,5 +1,5 @@
 // 构建完再查一遍：不公开的内容没有漏进去，站内链接都有落点。
-import { readdir, readFile } from "node:fs/promises";
+import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as config from "../content.config.mjs";
@@ -30,4 +30,10 @@ for (const [from, html] of pages) {
 }
 if (!pages.size) fail.push("没有生成任何页面");
 if (fail.length) { console.error([...new Set(fail)].slice(0, 40).join("\n")); process.exit(1); }
+const origin = (process.env.VITE_SITE_ORIGIN ?? "").replace(/\/$/, "");
+if (origin) {
+  const urls = [...pages.keys()].sort().map((p) => `<url><loc>${origin}${encodeURI(p)}</loc></url>`);
+  await writeFile(path.join(OUT, "assets/sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
+  await writeFile(path.join(OUT, "assets/robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+}
 console.log(`验过 ${pages.size} 页、${links} 条站内链接，没有断链，没有不公开的内容。`);

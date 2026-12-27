@@ -1,6 +1,7 @@
-import { isRouteErrorResponse, Link, Links, Meta, NavLink, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { isRouteErrorResponse, Link, Links, Meta, NavLink, Outlet, Scripts, ScrollRestoration, useLocation } from "react-router";
 import type { Route } from "./+types/root";
 import { ZoomProvider } from "~/components/ui";
+import { origin } from "~/lib/meta";
 import { early, Prefs } from "~/lib/prefs";
 import { site } from "~/lib/site.server";
 import "@fontsource-variable/noto-serif-sc";
@@ -11,6 +12,7 @@ export const links: Route.LinksFunction = () => [{ rel: "icon", href: "/favicon.
 const nav = [["/novel", "小说"], ["/map", "地图"], ["/gallery", "画集"], ["/peoples", "六族"], ["/library", "书房"], ["/sidestories", "旁传"], ["/search", "查找"]];
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const here = origin && origin + useLocation().pathname.replace(/(.)\/$/, "$1");
   return (
     <html lang="zh-CN" suppressHydrationWarning>
       <head>
@@ -20,6 +22,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: early }} />
         <Meta />
         <Links />
+        {here && <><link rel="canonical" href={here} /><meta property="og:url" content={here} /></>}
       </head>
       <body>
         <a className="skip" href="#main">跳到正文</a>
